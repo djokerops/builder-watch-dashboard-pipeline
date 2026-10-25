@@ -175,7 +175,7 @@ aaw_tx AS (
 or_tx AS (   -- Open Rails: CODE-ONLY
     SELECT count(DISTINCT hash) AS tx
     FROM dune.celo.transactions_attributed
-    WHERE block_date >= DATE '2026-10-06' AND block_date < DATE '2026-11-10'
+    WHERE block_date >= DATE '2026-10-06'
       AND EXISTS (SELECT 1 FROM open_rails_c c WHERE contains(split(multi_code, ','), c.code))
 ),
 
@@ -266,7 +266,7 @@ or_vol AS (   -- Open Rails: CODE-ONLY
     FROM (
         SELECT unique_key, max(amount_usd) AS amount_usd
         FROM dune.celo.transfers_attributed
-        WHERE block_date >= DATE '2026-10-06' AND block_date < DATE '2026-11-10'
+        WHERE block_date >= DATE '2026-10-06'
           AND EXISTS (SELECT 1 FROM open_rails_c c WHERE contains(split(multi_code, ','), c.code))
         GROUP BY unique_key
     )
@@ -335,7 +335,7 @@ aaw_u AS (
 or_u AS (   -- Open Rails: CODE-ONLY
     SELECT count(DISTINCT "from") AS users
     FROM dune.celo.transactions_attributed t
-    WHERE t.block_date >= DATE '2026-10-06' AND t.block_date < DATE '2026-11-10'
+    WHERE t.block_date >= DATE '2026-10-06'
       AND EXISTS (SELECT 1 FROM open_rails_c c WHERE contains(split(t.multi_code, ','), c.code))
 ),
 
@@ -359,7 +359,7 @@ or_fees AS (
     SELECT round(sum(chain_fees_usd), 2) AS f
     FROM dune.celo.agent_daily_code_metric
     WHERE on_allowlist AND hackathon = 'A.O. Open Rails'
-      AND day >= TIMESTAMP '2026-10-06' AND day < TIMESTAMP '2026-11-10'
+      AND day >= TIMESTAMP '2026-10-06'
 )
 
 -- Final per-hackathon table --------------------------------------------------
