@@ -496,14 +496,7 @@ SELECT
     'Oct-Nov 2026',
     (SELECT count(DISTINCT code) FROM query_8996000),
     CAST((SELECT active FROM or_act) AS bigint),
-    CAST((
-        SELECT count(DISTINCT CASE
-            WHEN repo_url LIKE '%github.com%'
-                THEN lower(regexp_extract(repo_url, 'github\.com/([^/\s]+)', 1))
-            ELSE lower(split_part(repo_url, '/', 1))
-        END)
-        FROM query_8996000 WHERE repo_url IS NOT NULL AND repo_url != ''
-    ) AS bigint),
+    CAST((SELECT count(DISTINCT builder_id) FROM query_8996029) AS bigint),
     CAST((SELECT tx FROM or_tx) AS bigint),
     (SELECT vol FROM or_vol),
     CAST((SELECT users FROM or_u) AS bigint),
