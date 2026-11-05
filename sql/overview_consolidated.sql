@@ -10,8 +10,10 @@
 -- Rows still overlap where hackathons ran concurrently (DeFAI & AaW both active in August)
 -- and so do not sum exactly to the deduped program totals.
 -- DeFAI/AaW handles read live from the allowlist tables; only PoS/Onchain agent-id lists are embedded.
+-- DeFAI is CODE-ONLY (its allowlist wallets carry unrelated personal activity that doubled volume).
 -- Agents on Open Rails is CODE-ONLY (live Loops API via query_8996000); its agent wallets
--- include high-volume personal addresses, so its metrics use builder codes only.
+-- include high-volume personal addresses, so its metrics use builder codes only. Open Rails VOLUME
+-- comes from query_8975671, which prices the Ripio local-currency stablecoins Dune leaves unpriced.
 -- ============================================================================
 WITH
 
@@ -52,12 +54,7 @@ onc_w AS (
       )
 ),
 
-defai_w AS (
-    SELECT DISTINCT wallet AS w
-    FROM dune.celo.dataset_agentic_defai_allowlist
-    WHERE wallet IS NOT NULL
-      AND wallet != 0x0000000000000000000000000000000000000000
-),
+-- DeFAI is CODE-ONLY (see tx/vol/users CTEs), so no defai_w wallet set is needed.
 
 aaw_w AS (
     SELECT DISTINCT wallet AS w
@@ -142,19 +139,11 @@ onc_act AS (
       AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-01'
 ),
 
-defai_tx AS (
-    SELECT count(DISTINCT h) AS tx
-    FROM (
-        SELECT hash AS h
-        FROM celo.transactions
-        WHERE ("from" IN (SELECT w FROM defai_w) OR to IN (SELECT w FROM defai_w))
-          AND block_date >= DATE '2026-07-01' AND block_date < DATE '2026-09-01'
-        UNION
-        SELECT hash
-        FROM dune.celo.transactions_attributed
-        WHERE block_date >= DATE '2026-07-01' AND block_date < DATE '2026-09-01'
-          AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(multi_code, ','), c.code))
-    )
+defai_tx AS (   -- DeFAI: CODE-ONLY (agent wallets carry unrelated personal activity)
+    SELECT count(DISTINCT hash) AS tx
+    FROM dune.celo.transactions_attributed
+    WHERE block_date >= DATE '2026-07-01' AND block_date < DATE '2026-08-11'
+      AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(multi_code, ','), c.code))
 ),
 
 aaw_tx AS (
@@ -185,6 +174,7 @@ defai_act AS (
     SELECT count(DISTINCT builder_code) AS active
     FROM dune.celo.agent_daily_code_metric
     WHERE on_allowlist AND hackathon = 'defai'
+      AND day >= TIMESTAMP '2026-07-01' AND day < TIMESTAMP '2026-08-11'
 ),
 
 aaw_act AS (
@@ -223,21 +213,13 @@ onc_vol AS (
     )
 ),
 
-defai_vol AS (
+defai_vol AS (   -- DeFAI: CODE-ONLY
     SELECT round(sum(amount_usd), 2) AS vol
     FROM (
         SELECT unique_key, max(amount_usd) AS amount_usd
-        FROM (
-            SELECT unique_key, amount_usd
-            FROM tokens_celo.transfers
-            WHERE ("from" IN (SELECT w FROM defai_w) OR to IN (SELECT w FROM defai_w))
-              AND block_date >= DATE '2026-07-01' AND block_date < DATE '2026-09-01'
-            UNION ALL
-            SELECT unique_key, amount_usd
-            FROM dune.celo.transfers_attributed
-            WHERE block_date >= DATE '2026-07-01' AND block_date < DATE '2026-09-01'
-              AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(multi_code, ','), c.code))
-        )
+        FROM dune.celo.transfers_attributed
+        WHERE block_date >= DATE '2026-07-01' AND block_date < DATE '2026-08-11'
+          AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(multi_code, ','), c.code))
         GROUP BY unique_key
     )
 ),
@@ -261,15 +243,10 @@ aaw_vol AS (
     )
 ),
 
-or_vol AS (   -- Open Rails: CODE-ONLY
-    SELECT round(sum(amount_usd), 2) AS vol
-    FROM (
-        SELECT unique_key, max(amount_usd) AS amount_usd
-        FROM dune.celo.transfers_attributed
-        WHERE block_date >= DATE '2026-10-06'
-          AND EXISTS (SELECT 1 FROM open_rails_c c WHERE contains(split(multi_code, ','), c.code))
-        GROUP BY unique_key
-    )
+or_vol AS (   -- Open Rails: AUTHORITATIVE volume from query_8975671 (prices Ripio local
+             -- stablecoins wARS/wBRL/cNGN/wCOP that Dune leaves unpriced; excludes gas-fee legs)
+    SELECT round(sum(volume_usd), 2) AS vol
+    FROM query_8975671
 ),
 
 -- Users: inbound payers to an agent wallet UNION builder-code senders ---------
@@ -298,21 +275,11 @@ onc_u AS (
     )
 ),
 
-defai_u AS (
-    SELECT count(DISTINCT u) AS users
-    FROM (
-        SELECT "from" AS u
-        FROM tokens_celo.transfers
-        WHERE to IN (SELECT w FROM defai_w)
-          AND block_date >= DATE '2026-07-01' AND block_date < DATE '2026-09-01'
-          AND "from" NOT IN (SELECT w FROM defai_w)
-          AND "from" != 0x0000000000000000000000000000000000000000
-        UNION
-        SELECT "from"
-        FROM dune.celo.transactions_attributed t
-        WHERE t.block_date >= DATE '2026-07-01' AND t.block_date < DATE '2026-09-01'
-          AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(t.multi_code, ','), c.code))
-    )
+defai_u AS (   -- DeFAI: CODE-ONLY
+    SELECT count(DISTINCT "from") AS users
+    FROM dune.celo.transactions_attributed t
+    WHERE t.block_date >= DATE '2026-07-01' AND t.block_date < DATE '2026-08-11'
+      AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(t.multi_code, ','), c.code))
 ),
 
 aaw_u AS (
@@ -345,7 +312,7 @@ defai_fees AS (
     SELECT round(sum(chain_fees_usd), 2) AS f
     FROM dune.celo.agent_daily_code_metric
     WHERE on_allowlist AND hackathon = 'defai'
-      AND day >= TIMESTAMP '2026-07-01' AND day < TIMESTAMP '2026-09-01'
+      AND day >= TIMESTAMP '2026-07-01' AND day < TIMESTAMP '2026-08-11'
 ),
 
 aaw_fees AS (

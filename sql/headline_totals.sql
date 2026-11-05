@@ -37,12 +37,7 @@ posonc_w AS (
       )
 ),
 
-defai_w AS (
-    SELECT DISTINCT wallet AS w
-    FROM dune.celo.dataset_agentic_defai_allowlist
-    WHERE wallet IS NOT NULL
-      AND wallet != 0x0000000000000000000000000000000000000000
-),
+-- DeFAI is CODE-ONLY (its allowlist wallets carry unrelated personal activity): no defai_w.
 
 aaw_w AS (
     SELECT DISTINCT wallet AS w
@@ -63,8 +58,6 @@ aaw_w AS (
 all_w AS (
     SELECT w FROM posonc_w
     UNION
-    SELECT w FROM defai_w
-    UNION
     SELECT w FROM aaw_w
 ),
 
@@ -82,6 +75,14 @@ all_c AS (
     SELECT DISTINCT code
     FROM query_8996000
     WHERE code IS NOT NULL AND code != ''
+),
+
+-- Codes for VOLUME only: Open Rails excluded (its volume is taken from the authoritative
+-- query_8975671, which prices the Ripio local stablecoins Dune leaves unpriced).
+all_c_novol AS (
+    SELECT code FROM all_c
+    EXCEPT
+    SELECT DISTINCT code FROM query_8996000 WHERE code IS NOT NULL AND code != ''
 ),
 
 -- Users: inbound payers to ANY agent wallet UNION builder-code senders -------
@@ -128,7 +129,7 @@ vol AS (
         SELECT unique_key, amount_usd
         FROM dune.celo.transfers_attributed t
         WHERE t.block_date >= DATE '2026-01-01'
-          AND EXISTS (SELECT 1 FROM all_c c WHERE contains(split(t.multi_code, ','), c.code))
+          AND EXISTS (SELECT 1 FROM all_c_novol c WHERE contains(split(t.multi_code, ','), c.code))
     )
     GROUP BY unique_key
 )
@@ -146,7 +147,9 @@ SELECT
     ) AS total_submissions,  -- GROSS; serial teams counted once per hackathon entry (distinct teams need handle resolution)
     (SELECT count(DISTINCT u) FROM usr) AS distinct_users,
     (SELECT count(DISTINCT h) FROM txu) AS distinct_tx,
-    (SELECT round(sum(amount_usd), 2) FROM vol) AS volume_usd,
+    -- generic volume (Open Rails codes excluded) + Open Rails authoritative volume
+    round(coalesce((SELECT sum(amount_usd) FROM vol), 0)
+        + coalesce((SELECT sum(volume_usd) FROM query_8975671), 0), 2) AS volume_usd,
     -- on-chain fees are only measurable where builder codes exist (DeFAI + AaW + Open Rails)
     (SELECT round(sum(chain_fees_usd), 2)
      FROM dune.celo.agent_daily_code_metric

@@ -76,12 +76,45 @@ def build(cfg=None, projects=None):
 
     all_wallets = sorted({w for s in team_wallets.values() for w in s})
     all_codes = sorted({c for s in team_codes.values() for c in s})
+
+    # Volume-source hackathons (e.g. Open Rails): their per-code volume is taken from an external
+    # authoritative query in build.py, so their codes are EXCLUDED from the generic volume SQL to
+    # avoid double counting. tx / users / fees still use the full code maps above.
+    vsrc = {h["id"]: h["volume_source_query"] for h in cfg["hackathons"] if h.get("volume_source_query")}
+    vsrc_pids = {pid for pid, (t, hid, pn) in pid_map.items() if hid in vsrc}
+    vsrc_codes = {c for (pid, t, c) in proj_code_pairs if pid in vsrc_pids}
+    proj_code_pairs_vol = [(p, t, c) for (p, t, c) in proj_code_pairs if c not in vsrc_codes]
+
+    # per-hackathon metric windows: a hackathon flagged enforce_window is bounded to
+    # [window.start, window.end); everything else uses [metrics_start, FAR) -- i.e. unbounded,
+    # the historical behaviour -- until it too is given a window. This stops a closed hackathon's
+    # codes/wallets from accruing activity forever after it ends.
+    FAR = "2999-01-01"
+    default_start = cfg.get("metrics_start", "2026-01-01")
+    hk_by_id = {h["id"]: h for h in cfg["hackathons"]}
+
+    def win(pid):
+        hk = hk_by_id[pid_map[pid][1]]
+        if hk.get("enforce_window"):
+            return hk["window"]["start"], hk["window"]["end"]
+        return default_start, FAR
+
+    proj_wallet_win = [(pid, t, w, *win(pid)) for (pid, t, w) in proj_wallet_pairs]
+    proj_code_win = [(pid, t, c, *win(pid)) for (pid, t, c) in proj_code_pairs]
+    proj_code_win_vol = [(pid, t, c, *win(pid)) for (pid, t, c) in proj_code_pairs_vol]
+    team_wallet_win = sorted({(t, w, s, e) for (pid, t, w, s, e) in proj_wallet_win})
+    team_code_win_vol = sorted({(t, c, s, e) for (pid, t, c, s, e) in proj_code_win_vol})
+
     return {
         "team_codes": {t: sorted(s) for t, s in team_codes.items()},
         "team_wallets": {t: sorted(s) for t, s in team_wallets.items()},
         "pid_map": pid_map,
-        "proj_wallet_pairs": proj_wallet_pairs,
-        "proj_code_pairs": proj_code_pairs,
+        "proj_wallet_win": proj_wallet_win,
+        "proj_code_win": proj_code_win,
+        "proj_code_win_vol": proj_code_win_vol,
+        "team_wallet_win": team_wallet_win,
+        "team_code_win_vol": team_code_win_vol,
         "all_wallets": all_wallets,
         "all_codes": all_codes,
+        "vsrc": vsrc,
     }

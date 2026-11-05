@@ -91,8 +91,15 @@ hackathons:
     seq: 6
     name: "Agentic Payments & DeFAI"
     month: "Jul-Aug 2026"
-    window: { start: "2026-07-01", end: "2026-09-01" }
+    # Hackathon closed 2026-08-10 16:00 UTC; end is exclusive (covers all of Aug 10).
+    window: { start: "2026-07-01", end: "2026-08-11" }
+    # enforce_window: bound metrics to [start, end). Closed hackathon -- its codes keep tagging
+    # activity for months afterwards, so without this the Watchtower counts post-close volume.
+    enforce_window: true
     type: builder_code
+    # code_only: DeFAI metrics are tracked by attribution CODE. Its allowlist wallets carry
+    # large unrelated personal activity that roughly doubled volume vs the code-tagged total.
+    code_only: true
     table: dune.celo.dataset_agentic_defai_allowlist
     code_metric_hackathon: "defai"     # value of agent_daily_code_metric.hackathon
     columns:
@@ -130,6 +137,10 @@ hackathons:
     # Source is the private live Loops-API feed (holds the API key), not a dune.celo.dataset_* table.
     source_query: 8996000        # projects[]  (code, project_name, repo_url, builder_id)
     builders_query: 8996029      # registrations[] (269 builder signups) -- reference only
+    # Volume is NOT recomputed generically (we only sum Dune's amount_usd, which is null for the
+    # Ripio local-currency stablecoins wARS/wBRL/cNGN/wCOP). Instead per-code volume is taken from
+    # this authoritative query, which prices those tokens and excludes gas-fee legs.
+    volume_source_query: 8975671   # columns: code, volume_usd
     code_metric_hackathon: "A.O. Open Rails"   # value in agent_daily_code_metric.hackathon
     columns:
       code: code

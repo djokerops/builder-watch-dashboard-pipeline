@@ -84,6 +84,27 @@ def main(dry_run=False):
             proj_users[pid_map[int(r["pid"])]] = r["users"] or 0
     team_vol = {r["team"]: (r["vol"] or 0) for r in vol_rows if r["team"] != "ALL"}
     proj_vol = {pid_map[int(r["pid"])]: (r["vol"] or 0) for r in pvol_rows if r["pid"] is not None}
+
+    # ---- authoritative volume for volume-source hackathons (Open Rails) ----
+    # Their codes were excluded from the generic volume SQL (they move Ripio local-currency
+    # stablecoins Dune leaves unpriced); take per-code volume from the authoritative query instead.
+    auth_team_vol = defaultdict(float)   # team_id -> volume to add
+    auth_total = 0.0
+    vsrc = h.get("vsrc") or {}
+    if vsrc:
+        code_auth = {}
+        for hid, qid in vsrc.items():
+            for r in step(f"vol_src[{hid}]", f"SELECT code, volume_usd FROM query_{qid}"):
+                c = (r.get("code") or "").strip()
+                if c:
+                    code_auth[c] = (code_auth.get(c) or 0) + (r.get("volume_usd") or 0)
+        for p in projects:
+            if p["hackathon_id"] in vsrc and p.get("code"):
+                v = code_auth.get(p["code"], 0) or 0
+                proj_vol[(p["team_id"], p["hackathon_id"], p["project_name"])] = v
+                auth_team_vol[p["team_id"]] += v
+                auth_total += v
+
     wstat = {r["team"]: r for r in status_rows}
     crec = {r["code"]: r for r in code_status}
     cfee = {r["code"]: (r["fees"] or 0) for r in fee_rows}
@@ -132,7 +153,7 @@ def main(dry_run=False):
         serial = nhk >= 3 and distinct_projects >= nhk
 
         tx = team_tx.get(tid, 0)
-        vol = team_vol.get(tid, 0.0)
+        vol = team_vol.get(tid, 0.0) + auth_team_vol.get(tid, 0.0)
         users = team_users.get(tid, 0)
         wallets = h["team_wallets"].get(tid, [])
         # recency: wallets (celo.transactions) + codes (daily code metric)
@@ -180,7 +201,7 @@ def main(dry_run=False):
     # ---- headline (one row, program-wide DISTINCT totals) ----
     grand_u = next((r["users"] for r in user_rows if r["team"] == "ALL" and r["pid"] is None), 0)
     grand_tx = next((r["tx"] for r in tx_rows if r["team"] == "ALL" and r["pid"] is None), 0)
-    grand_v = next((r["vol"] for r in vol_rows if r["team"] == "ALL"), 0)
+    grand_v = (next((r["vol"] for r in vol_rows if r["team"] == "ALL"), 0) or 0) + auth_total
     from collections import Counter
     tcnt = Counter(t["value_tier"] for t in teams)
     headline = {
