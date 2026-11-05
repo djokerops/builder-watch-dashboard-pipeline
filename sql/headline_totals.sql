@@ -63,38 +63,36 @@ all_w AS (
 
 -- Builder codes --------------------------------------------------------------
 
-all_c AS (
-    SELECT DISTINCT code
-    FROM dune.celo.dataset_agentic_defai_allowlist
-    WHERE code IS NOT NULL AND code != ''
-    UNION
-    SELECT DISTINCT code
-    FROM dune.celo.dataset_agents_at_work_allowlist
-    WHERE code IS NOT NULL AND code != ''
-    UNION
-    SELECT DISTINCT code
-    FROM query_8996000
+-- DeFAI is a CLOSED hackathon (ended 2026-08-10): its codes are bounded to [Jul 1, Aug 11)
+-- below so they stop accruing afterwards. AaW is ongoing-ish and Open Rails is live, both unbounded.
+defai_c AS (
+    SELECT DISTINCT code FROM dune.celo.dataset_agentic_defai_allowlist
     WHERE code IS NOT NULL AND code != ''
 ),
-
--- Codes for VOLUME only: Open Rails excluded (its volume is taken from the authoritative
--- query_8975671, which prices the Ripio local stablecoins Dune leaves unpriced).
-all_c_novol AS (
-    SELECT code FROM all_c
-    EXCEPT
+rest_c AS (   -- AaW + Open Rails codes (for users / tx)
+    SELECT DISTINCT code FROM dune.celo.dataset_agents_at_work_allowlist WHERE code IS NOT NULL AND code != ''
+    UNION
     SELECT DISTINCT code FROM query_8996000 WHERE code IS NOT NULL AND code != ''
+),
+aaw_c AS (    -- AaW codes only (for VOLUME; Open Rails volume comes from query_8975671)
+    SELECT DISTINCT code FROM dune.celo.dataset_agents_at_work_allowlist WHERE code IS NOT NULL AND code != ''
 ),
 
 -- Users: inbound payers to ANY agent wallet UNION builder-code senders -------
 -- (same wallet-union-code basis as tx and volume, so all three reconcile)
 
 usr AS (
-    SELECT "from" AS u
+    SELECT "from" AS u                                  -- DeFAI code senders (bounded to close)
+    FROM dune.celo.transactions_attributed t
+    WHERE t.block_date >= DATE '2026-07-01' AND t.block_date < DATE '2026-08-11'
+      AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(t.multi_code, ','), c.code))
+    UNION
+    SELECT "from"                                       -- AaW + Open Rails code senders
     FROM dune.celo.transactions_attributed t
     WHERE t.block_date >= DATE '2026-01-01'
-      AND EXISTS (SELECT 1 FROM all_c c WHERE contains(split(t.multi_code, ','), c.code))
+      AND EXISTS (SELECT 1 FROM rest_c c WHERE contains(split(t.multi_code, ','), c.code))
     UNION
-    SELECT "from"
+    SELECT "from"                                       -- inbound payers to PoS/Onchain/AaW wallets
     FROM tokens_celo.transfers
     WHERE to IN (SELECT w FROM all_w)
       AND block_date >= DATE '2026-01-01'
@@ -110,10 +108,15 @@ txu AS (
     WHERE ("from" IN (SELECT w FROM all_w) OR to IN (SELECT w FROM all_w))
       AND block_date >= DATE '2026-01-01'
     UNION
-    SELECT hash
+    SELECT hash                                         -- DeFAI code tx (bounded to close)
+    FROM dune.celo.transactions_attributed t
+    WHERE t.block_date >= DATE '2026-07-01' AND t.block_date < DATE '2026-08-11'
+      AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(t.multi_code, ','), c.code))
+    UNION
+    SELECT hash                                         -- AaW + Open Rails code tx
     FROM dune.celo.transactions_attributed t
     WHERE t.block_date >= DATE '2026-01-01'
-      AND EXISTS (SELECT 1 FROM all_c c WHERE contains(split(t.multi_code, ','), c.code))
+      AND EXISTS (SELECT 1 FROM rest_c c WHERE contains(split(t.multi_code, ','), c.code))
 ),
 
 -- Volume: DISTINCT transfers by unique_key -----------------------------------
@@ -126,10 +129,15 @@ vol AS (
         WHERE ("from" IN (SELECT w FROM all_w) OR to IN (SELECT w FROM all_w))
           AND block_date >= DATE '2026-01-01'
         UNION ALL
-        SELECT unique_key, amount_usd
+        SELECT unique_key, amount_usd                   -- DeFAI code transfers (bounded to close)
+        FROM dune.celo.transfers_attributed t
+        WHERE t.block_date >= DATE '2026-07-01' AND t.block_date < DATE '2026-08-11'
+          AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(t.multi_code, ','), c.code))
+        UNION ALL
+        SELECT unique_key, amount_usd                   -- AaW code transfers (Open Rails via query_8975671)
         FROM dune.celo.transfers_attributed t
         WHERE t.block_date >= DATE '2026-01-01'
-          AND EXISTS (SELECT 1 FROM all_c_novol c WHERE contains(split(t.multi_code, ','), c.code))
+          AND EXISTS (SELECT 1 FROM aaw_c c WHERE contains(split(t.multi_code, ','), c.code))
     )
     GROUP BY unique_key
 )
