@@ -117,6 +117,25 @@ hackathons:
       project: project_name
       github: github_repo
 
+  - id: open_rails
+    seq: 8
+    name: "Agents on Open Rails"
+    month: "Oct 2026 - ongoing"
+    # Still running: `end` is a forward placeholder; gap_weeks is clamped to 0 while ongoing.
+    window: { start: "2026-10-06", end: "2026-12-31" }
+    type: builder_code
+    # code_only: Open Rails is tracked purely by attribution CODES. Its agent wallets include
+    # personal/whale addresses whose unrelated activity would inflate volume (~$42M) -> never counted.
+    code_only: true
+    # Source is the private live Loops-API feed (holds the API key), not a dune.celo.dataset_* table.
+    source_query: 8996000        # projects[]  (code, project_name, repo_url, builder_id)
+    builders_query: 8996029      # registrations[] (269 builder signups) -- reference only
+    code_metric_hackathon: "A.O. Open Rails"   # value in agent_daily_code_metric.hackathon
+    columns:
+      code: code
+      project: project_name
+      github: repo_url
+
 # ---- Dune upload targets (tables replaced each run) -------------------------
 # NOTE: these are the UPLOAD names (what you pass to the upload API / type in the UI).
 # Dune automatically prepends "dataset_", so the live tables become:

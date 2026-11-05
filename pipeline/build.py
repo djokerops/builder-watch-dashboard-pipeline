@@ -128,7 +128,7 @@ def main(dry_run=False):
         status = ("Active-continued" if last_seq >= LATEST - 1 and nhk >= 2
                   else "Active-new" if last_seq >= LATEST - 1
                   else "Re-engage" if nhk >= 2 else "Dropped-once")
-        gap = round((today - END[last]).days / 7, 1)
+        gap = round(max(0, (today - END[last]).days) / 7, 1)   # 0 while a hackathon is still ongoing
         serial = nhk >= 3 and distinct_projects >= nhk
 
         tx = team_tx.get(tid, 0)

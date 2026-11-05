@@ -31,13 +31,15 @@ def build(cfg=None, projects=None):
     cfg = cfg or load_config()
     projects = projects or load_projects()
     htype = _types(cfg)
+    # code_only hackathons (e.g. Open Rails): tracked by attribution code, never agent wallet.
+    codeonly = {h["id"] for h in cfg["hackathons"] if h.get("code_only")}
     ex = {cfg["zero_address"].lower()[2:], cfg["registry_address"].lower()[2:]}
 
     def project_handles(p):
         t = htype[p["hackathon_id"]]
         codes = [p["code"]] if (p["code"] and t == "builder_code") else []
         wallets = []
-        if t in ("erc8004", "builder_code"):
+        if t in ("erc8004", "builder_code") and p["hackathon_id"] not in codeonly:
             wallets = [w for w in p["wallets"] if w and w.lower() not in ex]
         return codes, wallets
 

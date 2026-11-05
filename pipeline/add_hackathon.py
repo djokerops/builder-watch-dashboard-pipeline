@@ -20,6 +20,12 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", "", (s or "").lower())
 
 
+def repo_key(u):
+    """github.com/owner/repo (or gitlab) -> 'owner/repo', else None. Used to match returning builders."""
+    m = re.search(r"(?:github|gitlab)\.com[:/]+([^/\s]+)/([^/\s#?]+)", (u or "").lower())
+    return f"{m.group(1)}/{re.sub(r'.git$', '', m.group(2))}" if m else None
+
+
 def wnorm(w):
     m = re.search(r"([0-9a-f]{40})", (w or "").lower())
     w = m.group(1) if m else ""
@@ -27,6 +33,25 @@ def wnorm(w):
 
 
 def _fetch_rows(hk):
+    # Live-feed hackathons (e.g. Open Rails): rows come from a private saved query, not a dataset
+    # table. code_only -> never carry wallets (agent wallets are personal/whale addresses).
+    if hk.get("source_query"):
+        c = hk["columns"]
+        cols = [f"{c['code']} AS code",
+                f"{c.get('project', 'project_name')} AS project",
+                f"{c.get('github', 'repo_url')} AS github"]
+        rows = run_sql(f"SELECT {', '.join(cols)} FROM query_{hk['source_query']}")
+        out = []
+        for r in rows:
+            code = (r.get("code") or "").strip()
+            if not code:
+                continue
+            # Unnamed submissions fall back to their (unique) code as identity, so they don't
+            # all collapse onto one team via norm("") == "".
+            name = (r.get("project") or "").strip() or code
+            out.append({"project": name, "team_name": name, "github": r.get("github") or "",
+                        "code": code, "wallets": []})
+        return out
     t = hk["type"]
     if t == "project_submission":
         c = hk["columns"]
@@ -85,6 +110,13 @@ def main(hid):
             by_wallet[w] = tid
         by_name.setdefault(norm(info["name"]), tid)
 
+    # repo -> existing team_id, from prior project github/repo URLs (returning-builder signal)
+    by_repo = {}
+    for p in projects:
+        rk = repo_key(p.get("github") or (p.get("meta") or {}).get("url"))
+        if rk:
+            by_repo.setdefault(rk, p["team_id"])
+
     def next_id():
         n = max((int(t[1:]) for t in reg), default=0) + 1
         return f"T{n:03d}"
@@ -98,12 +130,17 @@ def main(hid):
             for w in r["wallets"]:
                 if w in by_wallet:
                     tid = by_wallet[w]; break
+        rk = repo_key(r["github"])
+        if not tid and rk and rk in by_repo:
+            tid = by_repo[rk]
         if not tid and norm(r["team_name"]) in by_name:
             tid = by_name[norm(r["team_name"])]
         if not tid:
             tid = next_id(); new_teams += 1
             reg[tid] = {"name": r["team_name"], "codes": [], "wallets": []}
             by_name[norm(r["team_name"])] = tid
+        if rk:
+            by_repo.setdefault(rk, tid)
         # update registry handles
         if r["code"] and r["code"] not in reg[tid]["codes"]:
             reg[tid]["codes"].append(r["code"]); by_code[r["code"]] = tid

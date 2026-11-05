@@ -42,7 +42,8 @@
  "T005": {
   "name": "AbaPay",
   "codes": [
-   "celo_9d71588659ec"
+   "celo_9d71588659ec",
+   "celo_2719403c6aff"
   ],
   "wallets": [
    "42fa463798ed129a9b5ee51721cb6db1bfcbe3b9",
@@ -505,7 +506,8 @@
  "T056": {
   "name": "Scout",
   "codes": [
-   "celo_526904bdff24"
+   "celo_526904bdff24",
+   "celo_0107eaa60597"
   ],
   "wallets": [
    "99d9d4705720d05400da1a06e33c8870cd1b33dc"
@@ -513,7 +515,9 @@
  },
  "T057": {
   "name": "SplitPayAgent",
-  "codes": [],
+  "codes": [
+   "celo_759bf11d2efc"
+  ],
   "wallets": [
    "6599d6e7af6b13a2fca80c7ca2035a94ee913293"
   ]
@@ -530,7 +534,8 @@
  "T059": {
   "name": "CeloDesk",
   "codes": [
-   "celo_5ad8f72f8a99"
+   "celo_5ad8f72f8a99",
+   "celo_3fce81a170fc"
   ],
   "wallets": [
    "00d1e86040d88397f4eb187c38dc527f6659e486"
@@ -690,7 +695,8 @@
  "T078": {
   "name": "Earmark",
   "codes": [
-   "celo_c4e6d31d42c8"
+   "celo_c4e6d31d42c8",
+   "celo_e8cc99294b28"
   ],
   "wallets": [
    "178977e82c4df50d5a7465f4495170dff9275363",
@@ -2481,5 +2487,523 @@
   "wallets": [
    "89c27f76eef3e09d798fb06a66dd461d7d21f111"
   ]
+ },
+ "T331": {
+  "name": "FLUX",
+  "codes": [
+   "celo_9f870c6e79fb"
+  ],
+  "wallets": []
+ },
+ "T332": {
+  "name": "ReplayCheck",
+  "codes": [
+   "celo_17ee521cbfea"
+  ],
+  "wallets": []
+ },
+ "T333": {
+  "name": "Open Rails AP-Check",
+  "codes": [
+   "celo_2053d78c084e"
+  ],
+  "wallets": []
+ },
+ "T334": {
+  "name": "MyPadi",
+  "codes": [
+   "celo_c42607f62b5b"
+  ],
+  "wallets": []
+ },
+ "T335": {
+  "name": "Wayan Warrior: AI agents buy short-video content with USA\u20ae on Celo",
+  "codes": [
+   "celo_c0170f9f7e58"
+  ],
+  "wallets": []
+ },
+ "T336": {
+  "name": "Trialoom",
+  "codes": [
+   "celo_043943600450"
+  ],
+  "wallets": []
+ },
+ "T337": {
+  "name": "Se\u00f1a",
+  "codes": [
+   "celo_aa27de260db7"
+  ],
+  "wallets": []
+ },
+ "T338": {
+  "name": "Traction-Check",
+  "codes": [
+   "celo_b77b99cca1bd"
+  ],
+  "wallets": []
+ },
+ "T339": {
+  "name": "Textile FX Route Lab",
+  "codes": [
+   "celo_4b23bdd2081f"
+  ],
+  "wallets": []
+ },
+ "T340": {
+  "name": "Al D\u00eda",
+  "codes": [
+   "celo_2ee02704a56d"
+  ],
+  "wallets": []
+ },
+ "T341": {
+  "name": "Arra",
+  "codes": [
+   "celo_00cfddd372fa"
+  ],
+  "wallets": []
+ },
+ "T342": {
+  "name": "Ayo",
+  "codes": [
+   "celo_fb726b4b2e54"
+  ],
+  "wallets": []
+ },
+ "T343": {
+  "name": "CorridorQuote",
+  "codes": [
+   "celo_73adba80892e"
+  ],
+  "wallets": []
+ },
+ "T344": {
+  "name": "Naira Desk",
+  "codes": [
+   "celo_1944046be211"
+  ],
+  "wallets": []
+ },
+ "T345": {
+  "name": "NairaGuard",
+  "codes": [
+   "celo_9efd0f97b491"
+  ],
+  "wallets": []
+ },
+ "T346": {
+  "name": "NairaBridgeFX",
+  "codes": [
+   "celo_f91a4dd61bbc"
+  ],
+  "wallets": []
+ },
+ "T347": {
+  "name": "Agent Bounty Board",
+  "codes": [
+   "celo_620289f1f610"
+  ],
+  "wallets": []
+ },
+ "T348": {
+  "name": "impay",
+  "codes": [
+   "celo_b97cdbaae280"
+  ],
+  "wallets": []
+ },
+ "T349": {
+  "name": "Arbolito",
+  "codes": [
+   "celo_e054d92430a5"
+  ],
+  "wallets": []
+ },
+ "T350": {
+  "name": "AR Data Agent",
+  "codes": [
+   "celo_85d42ed6ebcf"
+  ],
+  "wallets": []
+ },
+ "T351": {
+  "name": "Kiyoshi",
+  "codes": [
+   "celo_f6214d29d540"
+  ],
+  "wallets": []
+ },
+ "T352": {
+  "name": "NairaQuote",
+  "codes": [
+   "celo_1491b3c3f297"
+  ],
+  "wallets": []
+ },
+ "T353": {
+  "name": "Vigi (Ai Blockchain investor Adgent)",
+  "codes": [
+   "celo_6d966470558a"
+  ],
+  "wallets": []
+ },
+ "T354": {
+  "name": "Pact\u00e1",
+  "codes": [
+   "celo_dc3ce5f39b37"
+  ],
+  "wallets": []
+ },
+ "T355": {
+  "name": "Anon: the Celo x402 Index",
+  "codes": [
+   "celo_2cc7b29e484b"
+  ],
+  "wallets": []
+ },
+ "T356": {
+  "name": "Mermail",
+  "codes": [
+   "celo_cc4d6153b9b8"
+  ],
+  "wallets": []
+ },
+ "T357": {
+  "name": "Ad Video Agent",
+  "codes": [
+   "celo_1519250c9d8c"
+  ],
+  "wallets": []
+ },
+ "T358": {
+  "name": "Assay",
+  "codes": [
+   "celo_27fe67eb1be5"
+  ],
+  "wallets": []
+ },
+ "T359": {
+  "name": "Cobrador",
+  "codes": [
+   "celo_9da41a726508"
+  ],
+  "wallets": []
+ },
+ "T360": {
+  "name": "FX Delta Agent",
+  "codes": [
+   "celo_24acc530146f"
+  ],
+  "wallets": []
+ },
+ "T361": {
+  "name": "x402go",
+  "codes": [
+   "celo_b2cf011e82d7"
+  ],
+  "wallets": []
+ },
+ "T362": {
+  "name": "Alcanc\u00eda",
+  "codes": [
+   "celo_cbcc681c15b7"
+  ],
+  "wallets": []
+ },
+ "T363": {
+  "name": "AgentTab \u00d7 x402",
+  "codes": [
+   "celo_f4012694135b"
+  ],
+  "wallets": []
+ },
+ "T364": {
+  "name": "TaskPilot AI",
+  "codes": [
+   "celo_c386b0979578"
+  ],
+  "wallets": []
+ },
+ "T365": {
+  "name": "CreatorScoutAI",
+  "codes": [
+   "celo_07fa06ecd2c7"
+  ],
+  "wallets": []
+ },
+ "T366": {
+  "name": "CrawlPay",
+  "codes": [
+   "celo_757c2ac3b70c"
+  ],
+  "wallets": []
+ },
+ "T367": {
+  "name": "Remesso",
+  "codes": [
+   "celo_5cd35ca55baf"
+  ],
+  "wallets": []
+ },
+ "T368": {
+  "name": "Lumen Works Agent API (Lumen Pre-Sign Check + Lumen Agent Utilities)",
+  "codes": [
+   "celo_9c8960fd085e"
+  ],
+  "wallets": []
+ },
+ "T369": {
+  "name": "PadiRail",
+  "codes": [
+   "celo_efca24fa9605"
+  ],
+  "wallets": []
+ },
+ "T370": {
+  "name": "TesorerIA",
+  "codes": [
+   "celo_fbe4d00a2cb4"
+  ],
+  "wallets": []
+ },
+ "T371": {
+  "name": "Open Rails Data Agent",
+  "codes": [
+   "celo_d77d36f60ddb"
+  ],
+  "wallets": []
+ },
+ "T372": {
+  "name": "Tempo ZSpend CeloSpendGuard: Autonomous Agent Service BuyerAgent",
+  "codes": [
+   "celo_7c962d92c251"
+  ],
+  "wallets": []
+ },
+ "T373": {
+  "name": "Cobro",
+  "codes": [
+   "celo_bc3965e128ba"
+  ],
+  "wallets": []
+ },
+ "T374": {
+  "name": "celo_d0da34839ac6",
+  "codes": [
+   "celo_d0da34839ac6"
+  ],
+  "wallets": []
+ },
+ "T375": {
+  "name": "celo_941426f22c4e",
+  "codes": [
+   "celo_941426f22c4e"
+  ],
+  "wallets": []
+ },
+ "T376": {
+  "name": "celo_1ee6eed35c52",
+  "codes": [
+   "celo_1ee6eed35c52"
+  ],
+  "wallets": []
+ },
+ "T377": {
+  "name": "celo_502e1bea2794",
+  "codes": [
+   "celo_502e1bea2794"
+  ],
+  "wallets": []
+ },
+ "T378": {
+  "name": "celo_683ee8609385",
+  "codes": [
+   "celo_683ee8609385"
+  ],
+  "wallets": []
+ },
+ "T379": {
+  "name": "celo_b98d9ec5c9b8",
+  "codes": [
+   "celo_b98d9ec5c9b8"
+  ],
+  "wallets": []
+ },
+ "T380": {
+  "name": "celo_0124372f0dc2",
+  "codes": [
+   "celo_0124372f0dc2"
+  ],
+  "wallets": []
+ },
+ "T381": {
+  "name": "celo_16de1003cce6",
+  "codes": [
+   "celo_16de1003cce6"
+  ],
+  "wallets": []
+ },
+ "T382": {
+  "name": "celo_38d7f1aa57d2",
+  "codes": [
+   "celo_38d7f1aa57d2"
+  ],
+  "wallets": []
+ },
+ "T383": {
+  "name": "celo_9d43bf3ecad7",
+  "codes": [
+   "celo_9d43bf3ecad7"
+  ],
+  "wallets": []
+ },
+ "T384": {
+  "name": "celo_e514429fe96c",
+  "codes": [
+   "celo_e514429fe96c"
+  ],
+  "wallets": []
+ },
+ "T385": {
+  "name": "celo_c64fd6aded6a",
+  "codes": [
+   "celo_c64fd6aded6a"
+  ],
+  "wallets": []
+ },
+ "T386": {
+  "name": "celo_8aa2665ed377",
+  "codes": [
+   "celo_8aa2665ed377"
+  ],
+  "wallets": []
+ },
+ "T387": {
+  "name": "celo_27c274bb7c79",
+  "codes": [
+   "celo_27c274bb7c79"
+  ],
+  "wallets": []
+ },
+ "T388": {
+  "name": "celo_39f96dcb58cc",
+  "codes": [
+   "celo_39f96dcb58cc"
+  ],
+  "wallets": []
+ },
+ "T389": {
+  "name": "celo_dc2a8a09729e",
+  "codes": [
+   "celo_dc2a8a09729e"
+  ],
+  "wallets": []
+ },
+ "T390": {
+  "name": "celo_533403204d8f",
+  "codes": [
+   "celo_533403204d8f"
+  ],
+  "wallets": []
+ },
+ "T391": {
+  "name": "celo_6e7b9c9d8084",
+  "codes": [
+   "celo_6e7b9c9d8084"
+  ],
+  "wallets": []
+ },
+ "T392": {
+  "name": "celo_958bdac0d45b",
+  "codes": [
+   "celo_958bdac0d45b"
+  ],
+  "wallets": []
+ },
+ "T393": {
+  "name": "celo_d25b3d01e1b4",
+  "codes": [
+   "celo_d25b3d01e1b4"
+  ],
+  "wallets": []
+ },
+ "T394": {
+  "name": "celo_51c4a2ae2240",
+  "codes": [
+   "celo_51c4a2ae2240"
+  ],
+  "wallets": []
+ },
+ "T395": {
+  "name": "celo_6484aa5d18f2",
+  "codes": [
+   "celo_6484aa5d18f2"
+  ],
+  "wallets": []
+ },
+ "T396": {
+  "name": "celo_ee3c13be2ff7",
+  "codes": [
+   "celo_ee3c13be2ff7"
+  ],
+  "wallets": []
+ },
+ "T397": {
+  "name": "celo_b2fff2ac9413",
+  "codes": [
+   "celo_b2fff2ac9413"
+  ],
+  "wallets": []
+ },
+ "T398": {
+  "name": "celo_7935fb97e273",
+  "codes": [
+   "celo_7935fb97e273"
+  ],
+  "wallets": []
+ },
+ "T399": {
+  "name": "celo_5dc5307e96b5",
+  "codes": [
+   "celo_5dc5307e96b5"
+  ],
+  "wallets": []
+ },
+ "T400": {
+  "name": "celo_fe1cc6a95381",
+  "codes": [
+   "celo_fe1cc6a95381"
+  ],
+  "wallets": []
+ },
+ "T401": {
+  "name": "celo_09b7d0a51f16",
+  "codes": [
+   "celo_09b7d0a51f16"
+  ],
+  "wallets": []
+ },
+ "T402": {
+  "name": "celo_898a92e29688",
+  "codes": [
+   "celo_898a92e29688"
+  ],
+  "wallets": []
+ },
+ "T403": {
+  "name": "celo_4781ba9a079a",
+  "codes": [
+   "celo_4781ba9a079a"
+  ],
+  "wallets": []
+ },
+ "T404": {
+  "name": "celo_7955deac7b60",
+  "codes": [
+   "celo_7955deac7b60"
+  ],
+  "wallets": []
  }
 }
