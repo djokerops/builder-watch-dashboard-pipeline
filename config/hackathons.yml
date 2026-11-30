@@ -161,6 +161,9 @@ hackathons:
     type: builder_code
     # code_only: tracked by attribution CODES only, like Open Rails.
     code_only: true
+    # auto_sync: the daily CI appends new submissions from the live feed (pipeline/sync_live.py) and
+    # commits data/. Set it to false once the hackathon has closed and its project list is final.
+    auto_sync: true
     source_query: 9184523        # live Loops feed: projects[] (code, project_name, repo_url, builder_id, status)
     builders_query: 9184604      # registrations[] -- reference only
     # Per-code volume from the AOB project list, which prices unpriced local stablecoins (FX fallback)

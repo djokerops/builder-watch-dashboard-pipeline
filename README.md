@@ -70,11 +70,15 @@ python -m pipeline.run             # build + upload to Dune
 3. Fill in `use_case` for the new rows in `data/projects.json` (left blank by the loader), then commit `data/`.
 
 Live-feed hackathons (Loops API: Agents on Open Rails, Agents Open for Business) keep getting new
-submissions while they run. The loader is not run by CI, so re-sync them by hand and commit `data/`:
+submissions while they run. Those with `auto_sync: true` in the config are re-synced by the daily CI
+(`python -m pipeline.sync_live`), which appends only codes not yet in the seed and commits `data/`
+back to `main`. Set `auto_sync: false` once a hackathon closes. To sync one by hand:
 
 ```bash
 python -m pipeline.add_hackathon aob --sync   # appends only codes not yet in the seed
 ```
+
+New rows are added with a blank `use_case`; fill them in `data/projects.json` when convenient.
 
 Returning teams are matched by shared code / wallet, then by Loops `builder_id` (stable across Loops
 hackathons), then repo, then name. `code_metric_hackathon: unlisted` marks a hackathon whose codes are not
