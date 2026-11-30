@@ -1,11 +1,14 @@
 """Load a new hackathon's submissions into the committed seed, keeping team_ids stable.
 
-Usage:  python -m pipeline.add_hackathon <hackathon_id>     (id must already exist in config/hackathons.yml)
+Usage:  python -m pipeline.add_hackathon <hackathon_id>          (id must already exist in config/hackathons.yml)
+        python -m pipeline.add_hackathon <hackathon_id> --sync   (live-feed hackathon already loaded: append
+                                                                   only projects whose code is new, and backfill
+                                                                   builder_ids on the existing rows)
 
 It pulls the hackathon's rows from its Dune source table, turns each into a project, matches
-it to an existing team (shared wallet/code, else normalised name), and only mints a NEW
-team_id for genuinely new teams. Appends to data/projects.json and updates data/team_registry.json.
-Review the diff before committing.
+it to an existing team (shared code / wallet, then a shared Loops builder_id, then repo, else
+normalised name), and only mints a NEW team_id for genuinely new teams. Appends to
+data/projects.json and updates data/team_registry.json. Review the diff before committing.
 """
 import os, re, json, sys
 from . import handles as H
@@ -40,6 +43,8 @@ def _fetch_rows(hk):
         cols = [f"{c['code']} AS code",
                 f"{c.get('project', 'project_name')} AS project",
                 f"{c.get('github', 'repo_url')} AS github"]
+        if c.get("builder_ids"):
+            cols.append(f"{c['builder_ids']} AS builder_ids")
         rows = run_sql(f"SELECT {', '.join(cols)} FROM query_{hk['source_query']}")
         out = []
         for r in rows:
@@ -49,8 +54,9 @@ def _fetch_rows(hk):
             # Unnamed submissions fall back to their (unique) code as identity, so they don't
             # all collapse onto one team via norm("") == "".
             name = (r.get("project") or "").strip() or code
+            bids = [b.strip() for b in str(r.get("builder_ids") or "").split(",") if b.strip()]
             out.append({"project": name, "team_name": name, "github": r.get("github") or "",
-                        "code": code, "wallets": []})
+                        "code": code, "wallets": [], "builder_ids": bids})
         return out
     t = hk["type"]
     if t == "project_submission":
@@ -89,7 +95,7 @@ def _fetch_rows(hk):
     raise SystemExit(f"unknown hackathon type: {t}")
 
 
-def main(hid):
+def main(hid, sync=False):
     cfg = H.load_config()
     hk = next((x for x in cfg["hackathons"] if x["id"] == hid), None)
     if not hk:
@@ -97,9 +103,22 @@ def main(hid):
 
     projects = H.load_projects()
     reg = json.load(open(os.path.join(DATA, "team_registry.json")))
-    if any(p["hackathon_id"] == hid for p in projects):
-        print(f"warning: projects for '{hid}' already present; this will append duplicates. Aborting.")
+    existing = [p for p in projects if p["hackathon_id"] == hid]
+    if existing and not sync:
+        print(f"warning: projects for '{hid}' already present; this will append duplicates. Aborting. "
+              f"(Use --sync for a live-feed hackathon to add only new codes.)")
         return
+    if sync and not hk.get("source_query"):
+        raise SystemExit("--sync only applies to live-feed hackathons (source_query).")
+    fetched = _fetch_rows(hk)
+    if sync:
+        # backfill builder_ids on rows loaded earlier, then keep only codes not yet in the seed
+        bids_by_code = {r["code"]: r.get("builder_ids") or [] for r in fetched}
+        for p in existing:
+            if p.get("code") in bids_by_code:
+                p["builder_ids"] = bids_by_code[p["code"]]
+        have = {p.get("code") for p in existing}
+        fetched = [r for r in fetched if r["code"] not in have]
 
     # lookup: handle -> existing team_id, name -> existing team_id
     by_code, by_wallet, by_name = {}, {}, {}
@@ -117,12 +136,19 @@ def main(hid):
         if rk:
             by_repo.setdefault(rk, p["team_id"])
 
+    # Loops builder_id -> existing team_id (the id is stable across Loops hackathons, e.g. a builder
+    # from Agents on Open Rails who joins Agents Open for Business). Earliest project wins.
+    by_builder = {}
+    for p in projects:
+        for b in p.get("builder_ids") or []:
+            by_builder.setdefault(b, p["team_id"])
+
     def next_id():
         n = max((int(t[1:]) for t in reg), default=0) + 1
         return f"T{n:03d}"
 
     added_rows, new_teams = [], 0
-    for r in _fetch_rows(hk):
+    for r in fetched:
         tid = None
         if r["code"] and r["code"] in by_code:
             tid = by_code[r["code"]]
@@ -130,6 +156,10 @@ def main(hid):
             for w in r["wallets"]:
                 if w in by_wallet:
                     tid = by_wallet[w]; break
+        if not tid:
+            for b in r.get("builder_ids") or []:
+                if b in by_builder:
+                    tid = by_builder[b]; break
         rk = repo_key(r["github"])
         if not tid and rk and rk in by_repo:
             tid = by_repo[rk]
@@ -141,6 +171,8 @@ def main(hid):
             by_name[norm(r["team_name"])] = tid
         if rk:
             by_repo.setdefault(rk, tid)
+        for b in r.get("builder_ids") or []:
+            by_builder.setdefault(b, tid)
         # update registry handles
         if r["code"] and r["code"] not in reg[tid]["codes"]:
             reg[tid]["codes"].append(r["code"]); by_code[r["code"]] = tid
@@ -150,7 +182,8 @@ def main(hid):
         added_rows.append({
             "team_id": tid, "hackathon_id": hid, "project_name": r["project"],
             "team_name": reg[tid]["name"], "use_case": "", "github": r["github"],
-            "code": r["code"], "wallets": r["wallets"], "src_tx": None,
+            "code": r["code"], "wallets": r["wallets"], "builder_ids": r.get("builder_ids") or [],
+            "src_tx": None,
             "meta": {"team": reg[tid]["name"], "total_hackathons": "", "use_case": "", "tracks": "",
                      "status": "", "score": "", "tx_count": "", "dev_commits_mar": "", "dev_prs_mar": "",
                      "milestones_done": "", "milestones_total": "", "url": r["github"],
@@ -165,6 +198,7 @@ def main(hid):
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
-        raise SystemExit("usage: python -m pipeline.add_hackathon <hackathon_id>")
-    main(sys.argv[1])
+    args = [a for a in sys.argv[1:] if a != "--sync"]
+    if len(args) != 1:
+        raise SystemExit("usage: python -m pipeline.add_hackathon <hackathon_id> [--sync]")
+    main(args[0], sync="--sync" in sys.argv[1:])

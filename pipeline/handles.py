@@ -77,6 +77,12 @@ def build(cfg=None, projects=None):
     all_wallets = sorted({w for s in team_wallets.values() for w in s})
     all_codes = sorted({c for s in team_codes.values() for c in s})
 
+    # Codes whose hackathon is not allowlisted in dune.celo.agent_daily_code_metric (e.g. Agents Open
+    # for Business): their rows there are hackathon='unlisted', on_allowlist=false. Fees and code
+    # recency read those rows for these codes only.
+    unlisted_hk = {h["id"] for h in cfg["hackathons"] if h.get("code_metric_hackathon") == "unlisted"}
+    unlisted_codes = sorted({c for (pid, t, c) in proj_code_pairs if pid_map[pid][1] in unlisted_hk})
+
     # Volume-source hackathons (e.g. Open Rails): their per-code volume is taken from an external
     # authoritative query in build.py, so their codes are EXCLUDED from the generic volume SQL to
     # avoid double counting. tx / users / fees still use the full code maps above.
@@ -116,5 +122,6 @@ def build(cfg=None, projects=None):
         "team_code_win_vol": team_code_win_vol,
         "all_wallets": all_wallets,
         "all_codes": all_codes,
+        "unlisted_codes": unlisted_codes,
         "vsrc": vsrc,
     }

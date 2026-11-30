@@ -127,9 +127,11 @@ hackathons:
   - id: open_rails
     seq: 8
     name: "Agents on Open Rails"
-    month: "Oct 2026 - ongoing"
-    # Still running: `end` is a forward placeholder; gap_weeks is clamped to 0 while ongoing.
-    window: { start: "2026-10-06", end: "2026-12-31" }
+    month: "Oct-Nov 2026"
+    # Ran 2026-10-06 to 2026-11-09 (UTC, inclusive); end is exclusive. Bounded like DeFAI so its codes
+    # stop accruing after the close (matches the overview query 8912995 and volume query 8975671).
+    window: { start: "2026-10-06", end: "2026-11-10" }
+    enforce_window: true
     type: builder_code
     # code_only: Open Rails is tracked purely by attribution CODES. Its agent wallets include
     # personal/whale addresses whose unrelated activity would inflate volume (~$42M) -> never counted.
@@ -146,6 +148,32 @@ hackathons:
       code: code
       project: project_name
       github: repo_url
+      builder_ids: builder_id   # comma-separated Loops builder ids (stable across Loops hackathons)
+
+  - id: aob
+    seq: 9
+    name: "Agents Open for Business"
+    month: "Nov-Dec 2026"
+    # Runs 2026-11-20 14:00 to 2026-12-07 09:00 GMT; whole UTC days here, end exclusive.
+    # While it runs, gap_weeks is clamped to 0 (end is in the future).
+    window: { start: "2026-11-20", end: "2026-12-08" }
+    enforce_window: true
+    type: builder_code
+    # code_only: tracked by attribution CODES only, like Open Rails.
+    code_only: true
+    source_query: 9184523        # live Loops feed: projects[] (code, project_name, repo_url, builder_id, status)
+    builders_query: 9184604      # registrations[] -- reference only
+    # Per-code volume from the AOB project list, which prices unpriced local stablecoins (FX fallback)
+    # and excludes gas-fee legs. Columns used: code, volume_usd.
+    volume_source_query: 9189449
+    # AOB codes are not allowlisted in agent_daily_code_metric; their rows carry hackathon='unlisted'
+    # and on_allowlist=false, so fees / code recency read those rows (see queries.code_metric_filter).
+    code_metric_hackathon: "unlisted"
+    columns:
+      code: code
+      project: project_name
+      github: repo_url
+      builder_ids: builder_id
 
 # ---- Dune upload targets (tables replaced each run) -------------------------
 # NOTE: these are the UPLOAD names (what you pass to the upload API / type in the UI).

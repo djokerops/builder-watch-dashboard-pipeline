@@ -5,8 +5,12 @@
 --   tx     = distinct on-chain tx hashes across every agent wallet (sender OR recipient) UNION builder-code
 --   volume = SUM(amount_usd) over DISTINCT transfers (unique_key), agent wallet UNION builder-code
 --   total_submissions = sum of per-hackathon submission/agent counts across all hackathons (GROSS).
---   Includes the ongoing "Agents on Open Rails" hackathon via the live Loops API queries
---   (query_8996000 = projects). Fees now include Open Rails ('A.O. Open Rails' in the code metric).
+--   total_prizes_usd  = SUM(prize_usd) from the winners query (query_8920848); prizes with a NULL amount count as $0.
+--   Includes "Agents on Open Rails" via the live Loops API queries (query_8996000 = projects), bounded to its
+--   window 6 Oct - 9 Nov 2026 (inclusive) for users, tx and fees; its volume (query_8975671) uses the same window.
+--   Includes the ongoing "Agents Open for Business" (AOB) hackathon, CODE-ONLY, via the live Loops API (query_9184523 =
+--   projects). Its codes join rest_c for users / tx; its volume and fees are computed in the aob_* CTEs exactly as in the
+--   per-hackathon query (query_8912995), since AOB is not in dune.celo.agent_daily_code_metric.
 -- These are program-wide distinct counts; per-hackathon rows overlap and do not sum to them.
 -- ============================================================================
 WITH
@@ -64,15 +68,22 @@ all_w AS (
 -- Builder codes --------------------------------------------------------------
 
 -- DeFAI is a CLOSED hackathon (ended 2026-08-10): its codes are bounded to [Jul 1, Aug 11)
--- below so they stop accruing afterwards. AaW is ongoing-ish and Open Rails is live, both unbounded.
+-- below so they stop accruing afterwards. Open Rails (ended 2026-11-09) is bounded to [Oct 6, Nov 10) the same way.
+-- AaW and AOB codes are unbounded.
 defai_c AS (
     SELECT DISTINCT code FROM dune.celo.dataset_agentic_defai_allowlist
     WHERE code IS NOT NULL AND code != ''
 ),
-rest_c AS (   -- AaW + Open Rails codes (for users / tx)
+aob_c AS (    -- Agents Open for Business codes
+    SELECT DISTINCT lower(trim(code)) AS code FROM query_9184523 WHERE code IS NOT NULL AND code != ''
+),
+or_c AS (     -- Open Rails codes (bounded to its window below)
+    SELECT DISTINCT code FROM query_8996000 WHERE code IS NOT NULL AND code != ''
+),
+rest_c AS (   -- AaW + AOB codes (for users / tx)
     SELECT DISTINCT code FROM dune.celo.dataset_agents_at_work_allowlist WHERE code IS NOT NULL AND code != ''
     UNION
-    SELECT DISTINCT code FROM query_8996000 WHERE code IS NOT NULL AND code != ''
+    SELECT code FROM aob_c
 ),
 aaw_c AS (    -- AaW codes only (for VOLUME; Open Rails volume comes from query_8975671)
     SELECT DISTINCT code FROM dune.celo.dataset_agents_at_work_allowlist WHERE code IS NOT NULL AND code != ''
@@ -87,7 +98,12 @@ usr AS (
     WHERE t.block_date >= DATE '2026-07-01' AND t.block_date < DATE '2026-08-11'
       AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(t.multi_code, ','), c.code))
     UNION
-    SELECT "from"                                       -- AaW + Open Rails code senders
+    SELECT "from"                                       -- Open Rails code senders (bounded to its window)
+    FROM dune.celo.transactions_attributed t
+    WHERE t.block_date >= DATE '2026-10-06' AND t.block_date <= DATE '2026-11-09'
+      AND EXISTS (SELECT 1 FROM or_c c WHERE contains(split(t.multi_code, ','), c.code))
+    UNION
+    SELECT "from"                                       -- AaW + AOB code senders
     FROM dune.celo.transactions_attributed t
     WHERE t.block_date >= DATE '2026-01-01'
       AND EXISTS (SELECT 1 FROM rest_c c WHERE contains(split(t.multi_code, ','), c.code))
@@ -113,7 +129,12 @@ txu AS (
     WHERE t.block_date >= DATE '2026-07-01' AND t.block_date < DATE '2026-08-11'
       AND EXISTS (SELECT 1 FROM defai_c c WHERE contains(split(t.multi_code, ','), c.code))
     UNION
-    SELECT hash                                         -- AaW + Open Rails code tx
+    SELECT hash                                         -- Open Rails code tx (bounded to its window)
+    FROM dune.celo.transactions_attributed t
+    WHERE t.block_date >= DATE '2026-10-06' AND t.block_date <= DATE '2026-11-09'
+      AND EXISTS (SELECT 1 FROM or_c c WHERE contains(split(t.multi_code, ','), c.code))
+    UNION
+    SELECT hash                                         -- AaW + AOB code tx
     FROM dune.celo.transactions_attributed t
     WHERE t.block_date >= DATE '2026-01-01'
       AND EXISTS (SELECT 1 FROM rest_c c WHERE contains(split(t.multi_code, ','), c.code))
@@ -140,6 +161,83 @@ vol AS (
           AND EXISTS (SELECT 1 FROM aaw_c c WHERE contains(split(t.multi_code, ','), c.code))
     )
     GROUP BY unique_key
+),
+
+-- Agents Open for Business: fees and priced volume (same logic as query_8912995) ---
+
+aob_t AS (
+    SELECT DISTINCT t.hash, t."from" AS sender, lower(trim(x.c)) AS code, t.block_date,
+           coalesce(fa.token, t.fee_currency) AS fee_token,   -- null = gas paid in CELO
+           cast(t.gas_used AS double) * cast(t.gas_price AS double) / 1e18 AS fee_units
+    FROM dune.celo.transactions_attributed t
+    CROSS JOIN UNNEST(split(t.multi_code, ',')) AS x (c)
+    LEFT JOIN (VALUES   -- fee-currency adapter -> underlying stablecoin
+        (0x0e2a3e05bc9a16f5292a6170456a710cb89c6f72, 0x48065fbbe25f71c9282ddf5e1cd6d6a887483d5e),   -- USD₮
+        (0x2f25deb3848c207fc8e0c34035b3ba7fc157602b, 0xceba9300f2b948710d2653dd7b07f33a8b32118c),   -- USDC
+        (0x0357ee22278c922e1d36cfe6b899269b161880c4, 0xd2ab3c9a02dbbab236bfec45d1d755df4267f771)    -- USA₮
+    ) AS fa (adapter, token) ON fa.adapter = t.fee_currency
+    WHERE t.block_date >= DATE '2026-11-20' AND t.block_date <= DATE '2026-12-07'
+      AND t.multi_code IS NOT NULL
+      AND lower(trim(x.c)) IN (SELECT code FROM aob_c)
+),
+
+aob_px AS (   -- Dune daily prices over the AOB window (gas tokens + unpriced transfers)
+    SELECT contract_address, cast(timestamp AS date) AS day, avg(price) AS price
+    FROM prices.day
+    WHERE blockchain = 'celo' AND timestamp >= TIMESTAMP '2026-11-20'
+    GROUP BY 1, 2
+),
+
+aob_agg AS (
+    SELECT count(DISTINCT code)   AS active,
+           count(DISTINCT hash)   AS tx,
+           count(DISTINCT sender) AS users,
+           round(sum(fee_usd), 2) AS f
+    FROM (
+        SELECT a.code, a.hash, a.sender,
+               CASE WHEN row_number() OVER (PARTITION BY a.hash ORDER BY a.code) = 1   -- gas once per tx
+                    THEN a.fee_units * coalesce(p.price, CASE WHEN a.fee_token IS NOT NULL THEN 1.0 END) END AS fee_usd
+        FROM aob_t a
+        LEFT JOIN aob_px p ON p.contract_address = coalesce(a.fee_token, 0x471ece3750da237f93b8e339c536989b8978a438)   -- CELO
+                          AND p.day = a.block_date
+    )
+),
+
+aob_vol AS (
+    SELECT round(sum(coalesce(v.amount_usd, v.amount * p.price, v.amount / f.fx_per_usd)), 2) AS vol
+    FROM (
+        SELECT tr.unique_key, max(tr.block_date) AS block_date, max(tr.contract_address) AS contract_address,
+               max(tr.amount) AS amount, max(tr.amount_usd) AS amount_usd
+        FROM dune.celo.transfers_attributed tr
+        CROSS JOIN UNNEST(split(tr.multi_code, ',')) AS x (c)
+        LEFT JOIN (SELECT DISTINCT hash, fee_token FROM aob_t WHERE fee_token IS NOT NULL) gas
+               ON gas.hash = tr.tx_hash AND gas.fee_token = tr.contract_address
+        WHERE tr.block_date >= DATE '2026-11-20' AND tr.block_date <= DATE '2026-12-07'
+          AND tr.multi_code IS NOT NULL
+          AND lower(trim(x.c)) IN (SELECT code FROM aob_c)
+          AND tr."from" <> 0x000000000000000000000000000000000ce106a5
+          AND tr."to"   <> 0x000000000000000000000000000000000ce106a5
+          AND tr."to"   <> 0x4200000000000000000000000000000000000011
+          AND tr."to"   <> 0xcd437749e43a154c07f3553504c68fbfd56b8778   -- FeeHandler
+          AND NOT (gas.hash IS NOT NULL
+                   AND 0x0000000000000000000000000000000000000000 IN (tr."from", tr."to"))   -- gas legs
+        GROUP BY tr.unique_key
+    ) v
+    LEFT JOIN aob_px p ON p.contract_address = v.contract_address AND p.day = v.block_date
+    LEFT JOIN (VALUES   -- fallback FX: local currency per USD (USD tokens ≈ $1 if unpriced)
+        (0x0dc4f92879b7670e5f4e4e6e3c801d229129d90d, 1450.0),   -- wARS
+        (0xd76f5faf6888e24d9f04bf92a0c8b921fe4390e0, 5.10),     -- wBRL
+        (0x61d450a098b6a7f69fc4b98ce68198fe59768651, 940.0),    -- wCLP
+        (0x8a1d45e102e886510e891d2ec656a708991e2d76, 3182.0),   -- wCOP
+        (0x337e7456b420bd3481e7fa61fa9850343d610d34, 18.5),     -- wMXN
+        (0x4f34c8b3b5fb6d98da888f0fea543d4d9c9f2ebe, 3.75),     -- wPEN
+        (0x18bc5bcc660cf2b9ce3cd51a404afe1a0cbd3c22, 18081.0),  -- IDRX
+        (0xcfeafcdd06d3a0e3bf1596f8afa1cac1dc19ed60, 1545.5),   -- aPESO
+        (0xceba9300f2b948710d2653dd7b07f33a8b32118c, 1.0),      -- USDC
+        (0x48065fbbe25f71c9282ddf5e1cd6d6a887483d5e, 1.0),      -- USD₮
+        (0xd2ab3c9a02dbbab236bfec45d1d755df4267f771, 1.0),      -- USA₮
+        (0xdee98402a302e4d707fb9bf2bac66faeec31e8df, 1.0)       -- Aave aCelUSDT (tracks USD₮)
+    ) AS f (contract_address, fx_per_usd) ON f.contract_address = v.contract_address
 )
 
 SELECT
@@ -152,13 +250,22 @@ SELECT
       + (SELECT count(DISTINCT code) FROM dune.celo.dataset_agentic_defai_allowlist)
       + (SELECT count(DISTINCT code) FROM dune.celo.dataset_agents_at_work_allowlist)
       + (SELECT count(DISTINCT code) FROM query_8996000)
+      + (SELECT count(*) FROM aob_c)
     ) AS total_submissions,  -- GROSS; serial teams counted once per hackathon entry (distinct teams need handle resolution)
     (SELECT count(DISTINCT u) FROM usr) AS distinct_users,
     (SELECT count(DISTINCT h) FROM txu) AS distinct_tx,
-    -- generic volume (Open Rails codes excluded) + Open Rails authoritative volume
-    round(coalesce((SELECT sum(amount_usd) FROM vol), 0)
-        + coalesce((SELECT sum(volume_usd) FROM query_8975671), 0), 2) AS volume_usd,
-    -- on-chain fees are only measurable where builder codes exist (DeFAI + AaW + Open Rails)
-    (SELECT round(sum(chain_fees_usd), 2)
-     FROM dune.celo.agent_daily_code_metric
-     WHERE on_allowlist AND hackathon IN ('defai', 'agents_at_work', 'A.O. Open Rails')) AS total_fees_usd
+    -- generic volume (Open Rails / AOB codes excluded) + Open Rails authoritative volume + AOB priced volume
+    round(coalesce((SELECT sum(volume_usd) FROM query_8975671), 0)
+        + coalesce((SELECT sum(amount_usd) FROM vol), 0)
+        + coalesce((SELECT vol FROM aob_vol), 0), 2) AS volume_usd,
+    -- on-chain fees are only measurable where builder codes exist (DeFAI + AaW + Open Rails + AOB)
+    -- (Open Rails fees bounded to its window, 6 Oct - 9 Nov)
+    round((SELECT sum(chain_fees_usd)
+           FROM dune.celo.agent_daily_code_metric
+           WHERE on_allowlist
+             AND (hackathon IN ('defai', 'agents_at_work')
+                  OR (hackathon = 'A.O. Open Rails'
+                      AND day >= TIMESTAMP '2026-10-06' AND day < TIMESTAMP '2026-11-10')))
+        + coalesce((SELECT f FROM aob_agg), 0), 2) AS total_fees_usd,
+    -- prize money paid out across all hackathons (winners query; prizes with a NULL amount count as $0)
+    (SELECT coalesce(sum(prize_usd), 0) FROM query_8920848) AS total_prizes_usd
