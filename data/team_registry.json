@@ -3815,5 +3815,26 @@
    "celo_9f7deabd99a6"
   ],
   "wallets": []
+ },
+ "T518": {
+  "name": "AgentSpend Rail",
+  "codes": [
+   "celo_2033b0b19346"
+  ],
+  "wallets": []
+ },
+ "T519": {
+  "name": "celo_c0228acc2fa8",
+  "codes": [
+   "celo_c0228acc2fa8"
+  ],
+  "wallets": []
+ },
+ "T520": {
+  "name": "celo_d9e3c2fd94e6",
+  "codes": [
+   "celo_d9e3c2fd94e6"
+  ],
+  "wallets": []
  }
 }
