@@ -2804,7 +2804,7 @@
   "wallets": []
  },
  "T374": {
-  "name": "celo_d0da34839ac6",
+  "name": "cPilot",
   "codes": [
    "celo_d0da34839ac6"
   ],
@@ -2818,21 +2818,21 @@
   "wallets": []
  },
  "T376": {
-  "name": "celo_1ee6eed35c52",
+  "name": "MarketScout AI",
   "codes": [
    "celo_1ee6eed35c52"
   ],
   "wallets": []
  },
  "T377": {
-  "name": "celo_502e1bea2794",
+  "name": "Cobr\u00e1",
   "codes": [
    "celo_502e1bea2794"
   ],
   "wallets": []
  },
  "T378": {
-  "name": "celo_683ee8609385",
+  "name": "Contest Radar",
   "codes": [
    "celo_683ee8609385",
    "celo_22634e1f1e8d"
@@ -2847,14 +2847,15 @@
   "wallets": []
  },
  "T380": {
-  "name": "celo_0124372f0dc2",
+  "name": "ChainLens",
   "codes": [
-   "celo_0124372f0dc2"
+   "celo_0124372f0dc2",
+   "celo_ebbe2cd69837"
   ],
   "wallets": []
  },
  "T381": {
-  "name": "celo_16de1003cce6",
+  "name": "GROWTH SCOUT",
   "codes": [
    "celo_16de1003cce6",
    "celo_046f6be4dc48"
@@ -2869,21 +2870,21 @@
   "wallets": []
  },
  "T383": {
-  "name": "celo_9d43bf3ecad7",
+  "name": "OxBuy",
   "codes": [
    "celo_9d43bf3ecad7"
   ],
   "wallets": []
  },
  "T384": {
-  "name": "celo_e514429fe96c",
+  "name": "Tidewatch Verifier",
   "codes": [
    "celo_e514429fe96c"
   ],
   "wallets": []
  },
  "T385": {
-  "name": "celo_c64fd6aded6a",
+  "name": "Naira-Maker",
   "codes": [
    "celo_c64fd6aded6a"
   ],
@@ -2904,7 +2905,7 @@
   "wallets": []
  },
  "T388": {
-  "name": "celo_39f96dcb58cc",
+  "name": "Sentry",
   "codes": [
    "celo_39f96dcb58cc"
   ],
@@ -2925,28 +2926,28 @@
   "wallets": []
  },
  "T391": {
-  "name": "celo_6e7b9c9d8084",
+  "name": "YieldGuard Oracle",
   "codes": [
    "celo_6e7b9c9d8084"
   ],
   "wallets": []
  },
  "T392": {
-  "name": "celo_958bdac0d45b",
+  "name": "P.E.X.A",
   "codes": [
    "celo_958bdac0d45b"
   ],
   "wallets": []
  },
  "T393": {
-  "name": "celo_d25b3d01e1b4",
+  "name": "MangoJIT",
   "codes": [
    "celo_d25b3d01e1b4"
   ],
   "wallets": []
  },
  "T394": {
-  "name": "celo_51c4a2ae2240",
+  "name": "Kaada",
   "codes": [
    "celo_51c4a2ae2240"
   ],
@@ -2960,21 +2961,21 @@
   "wallets": []
  },
  "T396": {
-  "name": "celo_ee3c13be2ff7",
+  "name": "Vig\u00eda",
   "codes": [
    "celo_ee3c13be2ff7"
   ],
   "wallets": []
  },
  "T397": {
-  "name": "celo_b2fff2ac9413",
+  "name": "Payrail",
   "codes": [
    "celo_b2fff2ac9413"
   ],
   "wallets": []
  },
  "T398": {
-  "name": "celo_7935fb97e273",
+  "name": "Skew",
   "codes": [
    "celo_7935fb97e273",
    "celo_55a64f75ba4a"
@@ -2989,14 +2990,14 @@
   "wallets": []
  },
  "T400": {
-  "name": "celo_fe1cc6a95381",
+  "name": "Brief",
   "codes": [
    "celo_fe1cc6a95381"
   ],
   "wallets": []
  },
  "T401": {
-  "name": "celo_09b7d0a51f16",
+  "name": "Autonomous Inflation Hedge Agent (HEDGE//AGENT)",
   "codes": [
    "celo_09b7d0a51f16",
    "celo_e667c914009d"
@@ -3011,7 +3012,7 @@
   "wallets": []
  },
  "T403": {
-  "name": "celo_4781ba9a079a",
+  "name": "ORYN",
   "codes": [
    "celo_4781ba9a079a",
    "celo_09b3ddb9ca23"
@@ -3628,7 +3629,7 @@
   "wallets": []
  },
  "T491": {
-  "name": "celo_4547734d6ff4",
+  "name": "TripSplit",
   "codes": [
    "celo_4547734d6ff4"
   ],
@@ -3834,6 +3835,41 @@
   "name": "celo_d9e3c2fd94e6",
   "codes": [
    "celo_d9e3c2fd94e6"
+  ],
+  "wallets": []
+ },
+ "T521": {
+  "name": "Cowry AI Agent",
+  "codes": [],
+  "wallets": [
+   "6143120053f8f84edeaf2ee9d4486166e55c99aa"
+  ]
+ },
+ "T522": {
+  "name": "CapAgent",
+  "codes": [
+   "celo_f9bdfda423fc"
+  ],
+  "wallets": []
+ },
+ "T523": {
+  "name": "Bounty Payout Agent",
+  "codes": [
+   "celo_81a73dac2741"
+  ],
+  "wallets": []
+ },
+ "T524": {
+  "name": "celo_0fa20309f0d2",
+  "codes": [
+   "celo_0fa20309f0d2"
+  ],
+  "wallets": []
+ },
+ "T525": {
+  "name": "celo_bcac2d372bd6",
+  "codes": [
+   "celo_bcac2d372bd6"
   ],
   "wallets": []
  }

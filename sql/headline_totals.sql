@@ -26,7 +26,18 @@ onc_ids (id) AS (
     VALUES 9099, 9221, 9180, 9188, 9186, 9225, 9220, 9226, 9229, 9112, 9239, 9300,
            9209, 9182, 9223, 17, 1865, 9210, 187, 9051, 9308, 9231, 9268, 9274,
            9382, 9339, 9230, 9378, 9373, 9365, 9146, 9387, 9396, 9313, 9237, 9228,
-           1853, 131, 9358, 9149, 9426
+           1853, 131, 9358, 9149, 9426,
+           9103, 9196, 9214, 9222   -- ranked/winning entries missing from the original list: Monipay, Pay For API, Cowry, Sendease
+),
+
+-- Agents for Real World v2 submissions + announced winners missing from the submissions table
+-- (no tx data on record for them, so they add to registered / builders only)
+rw2 AS (
+    SELECT projecttitle, githubrepositories, celo_txs_mar_2026 FROM dune.celo.dataset_agents_real_world_v2
+    UNION ALL
+    SELECT * FROM (VALUES ('Toppa', 'toppa.cc', CAST(NULL AS bigint)),
+                          ('AgentHands', 'app-agenthands.vercel.app', CAST(NULL AS bigint)))
+        AS x (projecttitle, githubrepositories, celo_txs_mar_2026)
 ),
 
 -- Agent wallets --------------------------------------------------------------
@@ -248,7 +259,7 @@ aob_vol AS (
 SELECT
     (
         (SELECT count(DISTINCT projecttitle) FROM dune.celo.dataset_agent_hackathon_v1)
-      + (SELECT count(DISTINCT projecttitle) FROM dune.celo.dataset_agents_real_world_v2)
+      + (SELECT count(DISTINCT projecttitle) FROM rw2)
       + (SELECT count(DISTINCT CAST(agentid AS bigint)) FROM dune.celo.dataset_agents WHERE CAST(agentid AS bigint) IN (SELECT id FROM pos_ids))
       + (SELECT count(DISTINCT CAST(agentid AS bigint)) FROM dune.celo.dataset_agents WHERE CAST(agentid AS bigint) IN (SELECT id FROM onc_ids))
       + (SELECT count(DISTINCT project_slug) FROM dune.celo.dataset_synthesis_submissions)

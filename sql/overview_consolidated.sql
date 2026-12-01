@@ -34,7 +34,18 @@ onc_ids (id) AS (
     VALUES 9099, 9221, 9180, 9188, 9186, 9225, 9220, 9226, 9229, 9112, 9239, 9300,
            9209, 9182, 9223, 17, 1865, 9210, 187, 9051, 9308, 9231, 9268, 9274,
            9382, 9339, 9230, 9378, 9373, 9365, 9146, 9387, 9396, 9313, 9237, 9228,
-           1853, 131, 9358, 9149, 9426
+           1853, 131, 9358, 9149, 9426,
+           9103, 9196, 9214, 9222   -- ranked/winning entries missing from the original list: Monipay, Pay For API, Cowry, Sendease
+),
+
+-- Agents for Real World v2 submissions + announced winners missing from the submissions table
+-- (no tx data on record for them, so they add to registered / builders only)
+rw2 AS (
+    SELECT projecttitle, githubrepositories, celo_txs_mar_2026 FROM dune.celo.dataset_agents_real_world_v2
+    UNION ALL
+    SELECT * FROM (VALUES ('Toppa', 'toppa.cc', CAST(NULL AS bigint)),
+                          ('AgentHands', 'app-agenthands.vercel.app', CAST(NULL AS bigint)))
+        AS x (projecttitle, githubrepositories, celo_txs_mar_2026)
 ),
 
 -- Agent wallets per hackathon ------------------------------------------------
@@ -446,17 +457,17 @@ SELECT
     2,
     '2. Agents for Real World v2',
     'Mar 2026',
-    (SELECT count(DISTINCT projecttitle) FROM dune.celo.dataset_agents_real_world_v2),
-    CAST((SELECT count_if(celo_txs_mar_2026 > 0) FROM dune.celo.dataset_agents_real_world_v2) AS bigint),
+    (SELECT count(DISTINCT projecttitle) FROM rw2),
+    CAST((SELECT count_if(celo_txs_mar_2026 > 0) FROM rw2) AS bigint),
     CAST((
         SELECT count(DISTINCT CASE
             WHEN githubrepositories LIKE '%github.com%'
                 THEN lower(regexp_extract(githubrepositories, 'github\.com/([^/\s]+)', 1))
             ELSE lower(split_part(githubrepositories, '/', 1))
         END)
-        FROM dune.celo.dataset_agents_real_world_v2
+        FROM rw2
     ) AS bigint),
-    CAST((SELECT sum(celo_txs_mar_2026) FROM dune.celo.dataset_agents_real_world_v2) AS bigint),
+    CAST((SELECT sum(celo_txs_mar_2026) FROM rw2) AS bigint),
     NULL,
     NULL,
     NULL

@@ -50,6 +50,11 @@ hackathons:
       github: githubrepositories
       tx_count: celo_txs_mar_2026
       active_flag: "celo_txs_mar_2026 > 0"
+    # announced winners missing from the submissions table (team_id = their existing Synthesis team;
+    # no wallets on record, so they add to project/team counts but not to on-chain metrics)
+    extra_projects:
+      - { project: "Toppa", team_id: T298, github: "https://toppa.cc" }
+      - { project: "AgentHands", team_id: T237, github: "https://app-agenthands.vercel.app" }
 
   - id: pos
     seq: 3
@@ -72,7 +77,9 @@ hackathons:
     agent_ids: [9099, 9221, 9180, 9188, 9186, 9225, 9220, 9226, 9229, 9112, 9239, 9300,
                 9209, 9182, 9223, 17, 1865, 9210, 187, 9051, 9308, 9231, 9268, 9274,
                 9382, 9339, 9230, 9378, 9373, 9365, 9146, 9387, 9396, 9313, 9237, 9228,
-                1853, 131, 9358, 9149, 9426]
+                1853, 131, 9358, 9149, 9426,
+                # ranked/winning entries missing from the original list (announced results, Jun 2026):
+                9103, 9196, 9214, 9222]   # Monipay (MoniBot), Pay For API, Cowry, Sendease
 
   - id: synthesis
     seq: 5

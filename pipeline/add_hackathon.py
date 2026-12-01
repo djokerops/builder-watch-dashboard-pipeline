@@ -1,9 +1,13 @@
 """Load a new hackathon's submissions into the committed seed, keeping team_ids stable.
 
 Usage:  python -m pipeline.add_hackathon <hackathon_id>          (id must already exist in config/hackathons.yml)
-        python -m pipeline.add_hackathon <hackathon_id> --sync   (live-feed hackathon already loaded: append
-                                                                   only projects whose code is new, and backfill
-                                                                   builder_ids on the existing rows)
+        python -m pipeline.add_hackathon <hackathon_id> --sync   (hackathon already loaded: append only projects
+                                                                   not yet in the seed. Live feeds dedupe by code,
+                                                                   backfill builder_ids, and replace placeholder names
+                                                                   (name == code) once Loops has a published name;
+                                                                   erc8004 dedupes by agent wallet, so adding agent_ids
+                                                                   to the config and syncing picks them up;
+                                                                   project_submission dedupes by project name)
 
 It pulls the hackathon's rows from its Dune source table, turns each into a project, matches
 it to an existing team (shared code / wallet, then a shared Loops builder_id, then repo, else
@@ -95,6 +99,17 @@ def _fetch_rows(hk):
     raise SystemExit(f"unknown hackathon type: {t}")
 
 
+def _extra_rows(hk):
+    """Projects missing from a hackathon's source table but confirmed elsewhere (e.g. announced
+    winners), listed under `extra_projects` in the config. `team_id` pins the team explicitly."""
+    out = []
+    for e in hk.get("extra_projects") or []:
+        out.append({"project": e["project"], "team_name": e["project"], "github": e.get("github") or "",
+                    "code": "", "wallets": [wnorm(w) for w in e.get("wallets") or [] if wnorm(w)],
+                    "team_id": e.get("team_id")})
+    return out
+
+
 def main(hid, sync=False):
     cfg = H.load_config()
     hk = next((x for x in cfg["hackathons"] if x["id"] == hid), None)
@@ -108,17 +123,31 @@ def main(hid, sync=False):
         print(f"warning: projects for '{hid}' already present; this will append duplicates. Aborting. "
               f"(Use --sync for a live-feed hackathon to add only new codes.)")
         return
-    if sync and not hk.get("source_query"):
-        raise SystemExit("--sync only applies to live-feed hackathons (source_query).")
-    fetched = _fetch_rows(hk)
-    if sync:
+    fetched = _fetch_rows(hk) + _extra_rows(hk)
+    renamed = 0
+    if sync and hk.get("source_query"):
         # backfill builder_ids on rows loaded earlier, then keep only codes not yet in the seed
-        bids_by_code = {r["code"]: r.get("builder_ids") or [] for r in fetched}
+        by_code_row = {r["code"]: r for r in fetched}
         for p in existing:
-            if p.get("code") in bids_by_code:
-                p["builder_ids"] = bids_by_code[p["code"]]
+            r = by_code_row.get(p.get("code"))
+            if not r:
+                continue
+            p["builder_ids"] = r.get("builder_ids") or []
+            # a project loaded before it was published carries its code as a placeholder name;
+            # take the real name once Loops has one (on the project, its team and the registry)
+            if p["project_name"] == p["code"] and r["project"] != r["code"]:
+                p["project_name"] = r["project"]
+                info = reg.get(p["team_id"]) or {}
+                if info.get("name") == p["code"]:
+                    info["name"] = r["project"]
+                renamed += 1
         have = {p.get("code") for p in existing}
         fetched = [r for r in fetched if r["code"] not in have]
+    elif sync:
+        have_w = {w for p in existing for w in p.get("wallets") or []}
+        have_n = {norm(p["project_name"]) for p in existing}
+        fetched = [r for r in fetched
+                   if not (set(r["wallets"]) & have_w) and norm(r["project"]) not in have_n]
 
     # lookup: handle -> existing team_id, name -> existing team_id
     by_code, by_wallet, by_name = {}, {}, {}
@@ -149,8 +178,8 @@ def main(hid, sync=False):
 
     added_rows, new_teams = [], 0
     for r in fetched:
-        tid = None
-        if r["code"] and r["code"] in by_code:
+        tid = r.get("team_id")
+        if not tid and r["code"] and r["code"] in by_code:
             tid = by_code[r["code"]]
         if not tid:
             for w in r["wallets"]:
@@ -191,9 +220,19 @@ def main(hid, sync=False):
         })
 
     projects.extend(added_rows)
+    if renamed:
+        # keep every row's team_name in step with a renamed registry entry
+        for p in projects:
+            info = reg.get(p["team_id"]) or {}
+            n, tn = info.get("name"), p.get("team_name")
+            if n and tn != n and (not tn or tn in info.get("codes", [])):
+                p["team_name"] = n
+                if isinstance(p.get("meta"), dict):
+                    p["meta"]["team"] = n
     json.dump(projects, open(os.path.join(DATA, "projects.json"), "w"), indent=1)
     json.dump(reg, open(os.path.join(DATA, "team_registry.json"), "w"), indent=1)
-    print(f"added {len(added_rows)} projects for '{hid}' ({new_teams} new teams). "
+    print(f"added {len(added_rows)} projects for '{hid}' ({new_teams} new teams); "
+          f"{renamed} placeholder names replaced. "
           f"Review use_case fields (left blank) and commit data/.")
 
 

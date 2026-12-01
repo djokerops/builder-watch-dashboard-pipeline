@@ -80,6 +80,15 @@ python -m pipeline.add_hackathon aob --sync   # appends only codes not yet in th
 
 New rows are added with a blank `use_case`; fill them in `data/projects.json` when convenient.
 
+Loops only gives a project a name once the team publishes it; until then it is loaded with its code as a
+placeholder name. `--sync` replaces a placeholder (on the project, its team and the registry) as soon as
+the feed has a name, so unpublished projects keep showing as codes until they are published.
+
+`--sync` also works for closed, non-feed hackathons: an `erc8004` hackathon dedupes by agent wallet, so
+appending IDs to `agent_ids` and syncing adds just those agents; a `project_submission` hackathon dedupes by
+project name and also loads its `extra_projects` (confirmed entries missing from the source table, e.g.
+announced winners; `team_id` pins the team).
+
 Returning teams are matched by shared code / wallet, then by Loops `builder_id` (stable across Loops
 hackathons), then repo, then name. `code_metric_hackathon: unlisted` marks a hackathon whose codes are not
 allowlisted in `dune.celo.agent_daily_code_metric` (AOB); fees and code recency then read its `unlisted` rows.
