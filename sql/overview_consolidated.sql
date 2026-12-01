@@ -341,7 +341,7 @@ aob_t AS (
 aob_px AS (   -- Dune daily prices over the AOB window (gas tokens + unpriced transfers)
     SELECT contract_address, cast(timestamp AS date) AS day, avg(price) AS price
     FROM prices.day
-    WHERE blockchain = 'celo' AND timestamp >= TIMESTAMP '2026-11-20'
+    WHERE blockchain = 'celo' AND timestamp >= TIMESTAMP '2026-11-20' AND timestamp < TIMESTAMP '2026-12-08'
     GROUP BY 1, 2
 ),
 
