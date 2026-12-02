@@ -3106,7 +3106,8 @@
  "T416": {
   "name": "Puente",
   "codes": [
-   "celo_eabed0a00299"
+   "celo_eabed0a00299",
+   "celo_3117013300e2"
   ],
   "wallets": []
  },
@@ -3587,7 +3588,7 @@
   "wallets": []
  },
  "T485": {
-  "name": "celo_9658f5296f47",
+  "name": "TukangBayar",
   "codes": [
    "celo_9658f5296f47"
   ],
@@ -3870,6 +3871,48 @@
   "name": "celo_bcac2d372bd6",
   "codes": [
    "celo_bcac2d372bd6"
+  ],
+  "wallets": []
+ },
+ "T526": {
+  "name": "celo_abafb7ee041c",
+  "codes": [
+   "celo_abafb7ee041c"
+  ],
+  "wallets": []
+ },
+ "T527": {
+  "name": "celo_d22dcd3fff3f",
+  "codes": [
+   "celo_d22dcd3fff3f"
+  ],
+  "wallets": []
+ },
+ "T528": {
+  "name": "celo_bdf6714bcd7b",
+  "codes": [
+   "celo_bdf6714bcd7b"
+  ],
+  "wallets": []
+ },
+ "T529": {
+  "name": "celo_33d3be589ab6",
+  "codes": [
+   "celo_33d3be589ab6"
+  ],
+  "wallets": []
+ },
+ "T530": {
+  "name": "celo_d761d2466a42",
+  "codes": [
+   "celo_d761d2466a42"
+  ],
+  "wallets": []
+ },
+ "T531": {
+  "name": "celo_5fd48c169d70",
+  "codes": [
+   "celo_5fd48c169d70"
   ],
   "wallets": []
  }
