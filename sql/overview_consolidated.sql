@@ -139,14 +139,14 @@ pos_tx AS (
     SELECT count(DISTINCT hash) AS tx
     FROM celo.transactions
     WHERE ("from" IN (SELECT w FROM pos_w) OR to IN (SELECT w FROM pos_w))
-      AND block_date >= DATE '2026-04-01' AND block_date < DATE '2026-05-01'
+      AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-01'
 ),
 
 pos_act AS (
     SELECT count(DISTINCT "from") AS active
     FROM celo.transactions
     WHERE "from" IN (SELECT w FROM pos_w)
-      AND block_date >= DATE '2026-04-01' AND block_date < DATE '2026-05-01'
+      AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-01'
 ),
 
 onc_tx AS (
@@ -222,7 +222,7 @@ pos_vol AS (
         SELECT unique_key, max(amount_usd) AS amount_usd
         FROM tokens_celo.transfers
         WHERE ("from" IN (SELECT w FROM pos_w) OR to IN (SELECT w FROM pos_w))
-          AND block_date >= DATE '2026-04-01' AND block_date < DATE '2026-05-01'
+          AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-01'
         GROUP BY unique_key
     )
 ),
@@ -282,7 +282,7 @@ pos_u AS (
         SELECT "from" AS u
         FROM tokens_celo.transfers
         WHERE to IN (SELECT w FROM pos_w)
-          AND block_date >= DATE '2026-04-01' AND block_date < DATE '2026-05-01'
+          AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-01'
           AND "from" NOT IN (SELECT w FROM pos_w)
           AND "from" != 0x0000000000000000000000000000000000000000
     )
@@ -476,7 +476,7 @@ UNION ALL
 SELECT
     3,
     '3. Proof of Ship AI Track',
-    'Apr 2026',
+    'May 2026',
     (SELECT count(DISTINCT CAST(agentid AS bigint)) FROM dune.celo.dataset_agents WHERE CAST(agentid AS bigint) IN (SELECT id FROM pos_ids)),
     CAST((SELECT active FROM pos_act) AS bigint),
     CAST((SELECT b FROM pos_reg) AS bigint),

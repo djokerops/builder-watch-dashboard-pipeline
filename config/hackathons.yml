@@ -59,8 +59,10 @@ hackathons:
   - id: pos
     seq: 3
     name: "Proof of Ship AI Track"
-    month: "Apr 2026"
-    window: { start: "2026-04-01", end: "2026-05-01" }
+    # Ran inside May's Proof of Ship (Talent Sprint 2, grant 1234), per the Celo Devs newsletter
+    # posts of 5, 18 and 29 May 2026. Separate $1K pool (4 x $250) on top of the sprint's $5K.
+    month: "May 2026"
+    window: { start: "2026-05-01", end: "2026-06-01" }
     type: erc8004
     registry_table: dune.celo.dataset_agents
     agent_ids: [9100, 9110, 6386, 9103, 9098, 9105, 9056, 9112, 9054, 9116, 9055, 187,
