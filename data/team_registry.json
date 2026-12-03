@@ -3714,7 +3714,7 @@
   "wallets": []
  },
  "T503": {
-  "name": "celo_a3c6fa45e214",
+  "name": "SettleNG",
   "codes": [
    "celo_a3c6fa45e214"
   ],
@@ -3868,7 +3868,7 @@
   "wallets": []
  },
  "T525": {
-  "name": "celo_bcac2d372bd6",
+  "name": "GrowTendril",
   "codes": [
    "celo_bcac2d372bd6"
   ],
@@ -3882,7 +3882,7 @@
   "wallets": []
  },
  "T527": {
-  "name": "celo_d22dcd3fff3f",
+  "name": "Rupiah Payout Agent",
   "codes": [
    "celo_d22dcd3fff3f"
   ],
@@ -3913,6 +3913,76 @@
   "name": "celo_5fd48c169d70",
   "codes": [
    "celo_5fd48c169d70"
+  ],
+  "wallets": []
+ },
+ "T532": {
+  "name": "Penny FX Quote",
+  "codes": [
+   "celo_3b6782d3d9e3"
+  ],
+  "wallets": []
+ },
+ "T533": {
+  "name": "TreasuryGuard",
+  "codes": [
+   "celo_0c1065e6c683"
+  ],
+  "wallets": []
+ },
+ "T534": {
+  "name": "TestedByAura Celo Guard",
+  "codes": [
+   "celo_b37e16324f63"
+  ],
+  "wallets": []
+ },
+ "T535": {
+  "name": "RemitSentinel",
+  "codes": [
+   "celo_859be15acd1c"
+  ],
+  "wallets": []
+ },
+ "T536": {
+  "name": "TAB",
+  "codes": [
+   "celo_6830853afeab"
+  ],
+  "wallets": []
+ },
+ "T537": {
+  "name": "celo_a320d50f98ec",
+  "codes": [
+   "celo_a320d50f98ec"
+  ],
+  "wallets": []
+ },
+ "T538": {
+  "name": "celo_544a8f82d6ed",
+  "codes": [
+   "celo_544a8f82d6ed"
+  ],
+  "wallets": []
+ },
+ "T539": {
+  "name": "celo_84584378579e",
+  "codes": [
+   "celo_84584378579e"
+  ],
+  "wallets": []
+ },
+ "T540": {
+  "name": "celo_e3ea7f0a20b2",
+  "codes": [
+   "celo_e3ea7f0a20b2"
+  ],
+  "wallets": []
+ },
+ "T541": {
+  "name": "celo_1fe2e5688c2c",
+  "codes": [
+   "celo_1fe2e5688c2c"
   ],
   "wallets": []
  }

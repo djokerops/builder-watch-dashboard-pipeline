@@ -17546,8 +17546,8 @@
  {
   "team_id": "T503",
   "hackathon_id": "aob",
-  "project_name": "celo_a3c6fa45e214",
-  "team_name": "celo_a3c6fa45e214",
+  "project_name": "SettleNG",
+  "team_name": "SettleNG",
   "use_case": "",
   "github": "",
   "code": "celo_a3c6fa45e214",
@@ -17557,7 +17557,7 @@
   ],
   "src_tx": null,
   "meta": {
-   "team": "celo_a3c6fa45e214",
+   "team": "SettleNG",
    "total_hackathons": "",
    "use_case": "",
    "tracks": "",
@@ -17786,7 +17786,7 @@
  {
   "team_id": "T381",
   "hackathon_id": "aob",
-  "project_name": "celo_046f6be4dc48",
+  "project_name": "CorridorPay",
   "team_name": "GROWTH SCOUT",
   "use_case": "",
   "github": "",
@@ -18622,8 +18622,8 @@
  {
   "team_id": "T525",
   "hackathon_id": "aob",
-  "project_name": "celo_bcac2d372bd6",
-  "team_name": "celo_bcac2d372bd6",
+  "project_name": "GrowTendril",
+  "team_name": "GrowTendril",
   "use_case": "",
   "github": "",
   "code": "celo_bcac2d372bd6",
@@ -18633,7 +18633,7 @@
   ],
   "src_tx": null,
   "meta": {
-   "team": "celo_bcac2d372bd6",
+   "team": "GrowTendril",
    "total_hackathons": "",
    "use_case": "",
    "tracks": "",
@@ -18682,8 +18682,8 @@
  {
   "team_id": "T527",
   "hackathon_id": "aob",
-  "project_name": "celo_d22dcd3fff3f",
-  "team_name": "celo_d22dcd3fff3f",
+  "project_name": "Rupiah Payout Agent",
+  "team_name": "Rupiah Payout Agent",
   "use_case": "",
   "github": "",
   "code": "celo_d22dcd3fff3f",
@@ -18693,7 +18693,7 @@
   ],
   "src_tx": null,
   "meta": {
-   "team": "celo_d22dcd3fff3f",
+   "team": "Rupiah Payout Agent",
    "total_hackathons": "",
    "use_case": "",
    "tracks": "",
@@ -18844,6 +18844,306 @@
   "src_tx": null,
   "meta": {
    "team": "celo_5fd48c169d70",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T532",
+  "hackathon_id": "aob",
+  "project_name": "Penny FX Quote",
+  "team_name": "Penny FX Quote",
+  "use_case": "",
+  "github": "https://github.com/pennyops/penny-celo-fx",
+  "code": "celo_3b6782d3d9e3",
+  "wallets": [],
+  "builder_ids": [
+   "3edd2ade-6037-4bed-a161-328f501e46c8"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "Penny FX Quote",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/pennyops/penny-celo-fx",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T533",
+  "hackathon_id": "aob",
+  "project_name": "TreasuryGuard",
+  "team_name": "TreasuryGuard",
+  "use_case": "",
+  "github": "https://github.com/TranDuy-eth/treasuryguard-celo",
+  "code": "celo_0c1065e6c683",
+  "wallets": [],
+  "builder_ids": [
+   "60564aa8-df13-45b1-a75c-85ef8bcda855"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "TreasuryGuard",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/TranDuy-eth/treasuryguard-celo",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T534",
+  "hackathon_id": "aob",
+  "project_name": "TestedByAura Celo Guard",
+  "team_name": "TestedByAura Celo Guard",
+  "use_case": "",
+  "github": "https://github.com/AZERINVEST/celo-loops-agent",
+  "code": "celo_b37e16324f63",
+  "wallets": [],
+  "builder_ids": [
+   "8238938b-3053-47a3-89e4-329b01fb566a"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "TestedByAura Celo Guard",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/AZERINVEST/celo-loops-agent",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T535",
+  "hackathon_id": "aob",
+  "project_name": "RemitSentinel",
+  "team_name": "RemitSentinel",
+  "use_case": "",
+  "github": "https://github.com/ckk518314-png/remit-sentinel-celo",
+  "code": "celo_859be15acd1c",
+  "wallets": [],
+  "builder_ids": [
+   "5bd7662a-44d3-4bc1-8068-2311761f68dc"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "RemitSentinel",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/ckk518314-png/remit-sentinel-celo",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T536",
+  "hackathon_id": "aob",
+  "project_name": "TAB",
+  "team_name": "TAB",
+  "use_case": "",
+  "github": "https://github.com/itsolaph/tabline",
+  "code": "celo_6830853afeab",
+  "wallets": [],
+  "builder_ids": [
+   "d6dc50bd-bf46-4b5c-832f-1ec3e41f659e"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "TAB",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/itsolaph/tabline",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T537",
+  "hackathon_id": "aob",
+  "project_name": "celo_a320d50f98ec",
+  "team_name": "celo_a320d50f98ec",
+  "use_case": "",
+  "github": "",
+  "code": "celo_a320d50f98ec",
+  "wallets": [],
+  "builder_ids": [
+   "42531fd5-e3d8-44b0-8c8d-88ecb0be2fcc"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "celo_a320d50f98ec",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T538",
+  "hackathon_id": "aob",
+  "project_name": "celo_544a8f82d6ed",
+  "team_name": "celo_544a8f82d6ed",
+  "use_case": "",
+  "github": "",
+  "code": "celo_544a8f82d6ed",
+  "wallets": [],
+  "builder_ids": [
+   "4b9080f8-f0d1-435f-a3ff-f0b67403c80a"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "celo_544a8f82d6ed",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T539",
+  "hackathon_id": "aob",
+  "project_name": "celo_84584378579e",
+  "team_name": "celo_84584378579e",
+  "use_case": "",
+  "github": "",
+  "code": "celo_84584378579e",
+  "wallets": [],
+  "builder_ids": [
+   "79f8262c-7b8e-454e-bf90-a73ddc619707"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "celo_84584378579e",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T540",
+  "hackathon_id": "aob",
+  "project_name": "celo_e3ea7f0a20b2",
+  "team_name": "celo_e3ea7f0a20b2",
+  "use_case": "",
+  "github": "",
+  "code": "celo_e3ea7f0a20b2",
+  "wallets": [],
+  "builder_ids": [
+   "a05c40df-2d49-45c1-8a10-755afda25c89"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "celo_e3ea7f0a20b2",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T541",
+  "hackathon_id": "aob",
+  "project_name": "celo_1fe2e5688c2c",
+  "team_name": "celo_1fe2e5688c2c",
+  "use_case": "",
+  "github": "",
+  "code": "celo_1fe2e5688c2c",
+  "wallets": [],
+  "builder_ids": [
+   "30ebd006-01cd-4fa5-8353-28528b072956"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "celo_1fe2e5688c2c",
    "total_hackathons": "",
    "use_case": "",
    "tracks": "",
