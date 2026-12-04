@@ -507,7 +507,8 @@
   "name": "Scout",
   "codes": [
    "celo_526904bdff24",
-   "celo_0107eaa60597"
+   "celo_0107eaa60597",
+   "celo_b69952d23f53"
   ],
   "wallets": [
    "99d9d4705720d05400da1a06e33c8870cd1b33dc"
@@ -2572,7 +2573,8 @@
  "T341": {
   "name": "Arra",
   "codes": [
-   "celo_00cfddd372fa"
+   "celo_00cfddd372fa",
+   "celo_9bf0687adf2f"
   ],
   "wallets": []
  },
@@ -3174,7 +3176,8 @@
  "T425": {
   "name": "Adelanto",
   "codes": [
-   "celo_0e96c1ff3fa8"
+   "celo_0e96c1ff3fa8",
+   "celo_522446ba46fb"
   ],
   "wallets": []
  },
@@ -3272,7 +3275,8 @@
  "T439": {
   "name": "Cruce",
   "codes": [
-   "celo_e9b169ee6ae6"
+   "celo_e9b169ee6ae6",
+   "celo_ddf51749a7a0"
   ],
   "wallets": []
  },
@@ -3599,7 +3603,7 @@
   "wallets": []
  },
  "T486": {
-  "name": "celo_3175e01fb588",
+  "name": "HaxenMed Restock Agent",
   "codes": [
    "celo_3175e01fb588"
   ],
@@ -3641,7 +3645,7 @@
   "wallets": []
  },
  "T492": {
-  "name": "celo_3b809d9d0629",
+  "name": "Meno",
   "codes": [
    "celo_3b809d9d0629"
   ],
@@ -3683,7 +3687,7 @@
   "wallets": []
  },
  "T498": {
-  "name": "celo_22457cbb8899",
+  "name": "HumanSignal",
   "codes": [
    "celo_22457cbb8899"
   ],
@@ -3830,7 +3834,7 @@
   "wallets": []
  },
  "T519": {
-  "name": "celo_c0228acc2fa8",
+  "name": "SupplyNaira",
   "codes": [
    "celo_c0228acc2fa8"
   ],
@@ -3893,7 +3897,7 @@
   "wallets": []
  },
  "T528": {
-  "name": "celo_bdf6714bcd7b",
+  "name": "Clerk",
   "codes": [
    "celo_bdf6714bcd7b"
   ],
@@ -3956,7 +3960,7 @@
   "wallets": []
  },
  "T537": {
-  "name": "celo_a320d50f98ec",
+  "name": "SewRelay",
   "codes": [
    "celo_a320d50f98ec"
   ],
@@ -4092,6 +4096,69 @@
  "T560": {
   "name": "Onchain Areahustle",
   "codes": [],
+  "wallets": []
+ },
+ "T561": {
+  "name": "Nonce",
+  "codes": [
+   "celo_7984a43413af"
+  ],
+  "wallets": []
+ },
+ "T562": {
+  "name": "Al\u00e1r\u00ecn\u00e0",
+  "codes": [
+   "celo_b4429cac0fa0"
+  ],
+  "wallets": []
+ },
+ "T563": {
+  "name": "Talentify",
+  "codes": [
+   "celo_6b4e55205899"
+  ],
+  "wallets": []
+ },
+ "T564": {
+  "name": "Vault Brief Runner",
+  "codes": [
+   "celo_79cd9c0cb120"
+  ],
+  "wallets": []
+ },
+ "T565": {
+  "name": "celo_84d15668357b",
+  "codes": [
+   "celo_84d15668357b"
+  ],
+  "wallets": []
+ },
+ "T566": {
+  "name": "celo_bce73ae00a78",
+  "codes": [
+   "celo_bce73ae00a78"
+  ],
+  "wallets": []
+ },
+ "T567": {
+  "name": "celo_1cf70e86ddb2",
+  "codes": [
+   "celo_1cf70e86ddb2"
+  ],
+  "wallets": []
+ },
+ "T568": {
+  "name": "celo_2257a4ae2723",
+  "codes": [
+   "celo_2257a4ae2723"
+  ],
+  "wallets": []
+ },
+ "T569": {
+  "name": "celo_28beb86ba178",
+  "codes": [
+   "celo_28beb86ba178"
+  ],
   "wallets": []
  }
 }
