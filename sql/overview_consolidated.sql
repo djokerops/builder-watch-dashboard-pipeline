@@ -6,7 +6,7 @@
 --   users  = distinct external payers: inbound to an agent wallet UNION builder-code senders
 -- Dev payout wallets (Real World recipient/payout) are NOT agent wallets -> excluded everywhere.
 -- Each hackathon is bounded to its own active window:
---   PoS = Apr, Onchain = May, DeFAI = Jul-Aug, AaW = Aug-Sep, Open Rails = 6 Oct - 9 Nov 2026 (inclusive),
+--   PoS = May, Onchain = 1 May - 15 Jun 2026 (submissions closed 15 Jun), DeFAI = Jul-Aug, AaW = Aug-Sep, Open Rails = 6 Oct - 9 Nov 2026 (inclusive),
 --   Open for Business = 20 Nov - 7 Dec 2026.
 -- Rows still overlap where hackathons ran concurrently (DeFAI & AaW both active in August)
 -- and so do not sum exactly to the deduped program totals.
@@ -30,12 +30,12 @@ pos_ids (id) AS (
            9149, 126, 9177, 9146, 9093, 9179, 9111
 ),
 
-onc_ids (id) AS (
-    VALUES 9099, 9221, 9180, 9188, 9186, 9225, 9220, 9226, 9229, 9112, 9239, 9300,
-           9209, 9182, 9223, 17, 1865, 9210, 187, 9051, 9308, 9231, 9268, 9274,
-           9382, 9339, 9230, 9378, 9373, 9365, 9146, 9387, 9396, 9313, 9237, 9228,
-           1853, 131, 9358, 9149, 9426,
-           9103, 9196, 9214, 9222   -- ranked/winning entries missing from the original list: Monipay, Pay For API, Cowry, Sendease
+onc_ids (id) AS (   -- agents of the 64 submitted projects (dune.celo.dataset_onchain_hackathon_submissions), 2026-12-04
+    VALUES 17, 187, 1853, 1865, 6386, 9051, 9059, 9099, 9103, 9112, 9146, 9180,
+           9182, 9186, 9188, 9196, 9197, 9209, 9210, 9214, 9219, 9220, 9221, 9222,
+           9223, 9225, 9226, 9228, 9229, 9230, 9231, 9232, 9233, 9234, 9235, 9236,
+           9237, 9238, 9239, 9268, 9274, 9275, 9300, 9308, 9313, 9339, 9351, 9352,
+           9373, 9378, 9387, 9393, 9395, 9396
 ),
 
 -- Agents for Real World v2 submissions + announced winners missing from the submissions table
@@ -153,14 +153,14 @@ onc_tx AS (
     SELECT count(DISTINCT hash) AS tx
     FROM celo.transactions
     WHERE ("from" IN (SELECT w FROM onc_w) OR to IN (SELECT w FROM onc_w))
-      AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-01'
+      AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-16'
 ),
 
 onc_act AS (
     SELECT count(DISTINCT "from") AS active
     FROM celo.transactions
     WHERE "from" IN (SELECT w FROM onc_w)
-      AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-01'
+      AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-16'
 ),
 
 defai_tx AS (   -- DeFAI: CODE-ONLY (agent wallets carry unrelated personal activity)
@@ -233,7 +233,7 @@ onc_vol AS (
         SELECT unique_key, max(amount_usd) AS amount_usd
         FROM tokens_celo.transfers
         WHERE ("from" IN (SELECT w FROM onc_w) OR to IN (SELECT w FROM onc_w))
-          AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-01'
+          AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-16'
         GROUP BY unique_key
     )
 ),
@@ -294,7 +294,7 @@ onc_u AS (
         SELECT "from" AS u
         FROM tokens_celo.transfers
         WHERE to IN (SELECT w FROM onc_w)
-          AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-01'
+          AND block_date >= DATE '2026-05-01' AND block_date < DATE '2026-06-16'
           AND "from" NOT IN (SELECT w FROM onc_w)
           AND "from" != 0x0000000000000000000000000000000000000000
     )
@@ -489,8 +489,8 @@ UNION ALL
 SELECT
     4,
     '4. AI Hackathon (Onchain)',
-    'May 2026',
-    (SELECT count(DISTINCT CAST(agentid AS bigint)) FROM dune.celo.dataset_agents WHERE CAST(agentid AS bigint) IN (SELECT id FROM onc_ids)),
+    'May-Jun 2026',
+    (SELECT count(*) FROM dune.celo.dataset_onchain_hackathon_submissions WHERE is_test = false AND duplicate_of IS NULL),
     CAST((SELECT active FROM onc_act) AS bigint),
     CAST((SELECT b FROM onc_reg) AS bigint),
     CAST((SELECT tx FROM onc_tx) AS bigint),

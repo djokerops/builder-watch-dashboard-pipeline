@@ -72,16 +72,20 @@ hackathons:
   - id: onchain
     seq: 4
     name: "AI Hackathon (Onchain)"
-    month: "May 2026"
-    window: { start: "2026-05-01", end: "2026-06-01" }
+    month: "May-Jun 2026"
+    window: { start: "2026-05-01", end: "2026-06-16" }   # submissions ran 8-15 Jun 2026; end is exclusive
     type: erc8004
     registry_table: dune.celo.dataset_agents
-    agent_ids: [9099, 9221, 9180, 9188, 9186, 9225, 9220, 9226, 9229, 9112, 9239, 9300,
-                9209, 9182, 9223, 17, 1865, 9210, 187, 9051, 9308, 9231, 9268, 9274,
-                9382, 9339, 9230, 9378, 9373, 9365, 9146, 9387, 9396, 9313, 9237, 9228,
-                1853, 131, 9358, 9149, 9426,
-                # ranked/winning entries missing from the original list (announced results, Jun 2026):
-                9103, 9196, 9214, 9222]   # Monipay (MoniBot), Pay For API, Cowry, Sendease
+    # Agents of the 64 submitted projects (data/onchain_submissions_2026-06.csv = dune.celo.dataset_onchain_hackathon_submissions;
+    # 68 rows minus 2 tests and 2 duplicates). Ids quoted in submissions, plus ids matched by registry name/agent wallet
+    # (scripts/onchain_submissions_map.py). 17 submitted projects have no mainnet agent. Registry agents with no
+    # submission were dropped on 2026-12-04: 131, 9149 VibePay, 9358 Pulse, 9365, 9382, 9426 CeloNeutral.
+    submissions_table: dune.celo.dataset_onchain_hackathon_submissions
+    agent_ids: [17, 187, 1853, 1865, 6386, 9051, 9059, 9099, 9103, 9112, 9146, 9180,
+                9182, 9186, 9188, 9196, 9197, 9209, 9210, 9214, 9219, 9220, 9221, 9222,
+                9223, 9225, 9226, 9228, 9229, 9230, 9231, 9232, 9233, 9234, 9235, 9236,
+                9237, 9238, 9239, 9268, 9274, 9275, 9300, 9308, 9313, 9339, 9351, 9352,
+                9373, 9378, 9387, 9393, 9395, 9396]
 
   - id: synthesis
     seq: 5

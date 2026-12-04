@@ -22,12 +22,12 @@ pos_ids (id) AS (
            9149, 126, 9177, 9146, 9093, 9179, 9111
 ),
 
-onc_ids (id) AS (
-    VALUES 9099, 9221, 9180, 9188, 9186, 9225, 9220, 9226, 9229, 9112, 9239, 9300,
-           9209, 9182, 9223, 17, 1865, 9210, 187, 9051, 9308, 9231, 9268, 9274,
-           9382, 9339, 9230, 9378, 9373, 9365, 9146, 9387, 9396, 9313, 9237, 9228,
-           1853, 131, 9358, 9149, 9426,
-           9103, 9196, 9214, 9222   -- ranked/winning entries missing from the original list: Monipay, Pay For API, Cowry, Sendease
+onc_ids (id) AS (   -- agents of the 64 submitted projects (dune.celo.dataset_onchain_hackathon_submissions), 2026-12-04
+    VALUES 17, 187, 1853, 1865, 6386, 9051, 9059, 9099, 9103, 9112, 9146, 9180,
+           9182, 9186, 9188, 9196, 9197, 9209, 9210, 9214, 9219, 9220, 9221, 9222,
+           9223, 9225, 9226, 9228, 9229, 9230, 9231, 9232, 9233, 9234, 9235, 9236,
+           9237, 9238, 9239, 9268, 9274, 9275, 9300, 9308, 9313, 9339, 9351, 9352,
+           9373, 9378, 9387, 9393, 9395, 9396
 ),
 
 -- Agents for Real World v2 submissions + announced winners missing from the submissions table
@@ -261,7 +261,7 @@ SELECT
         (SELECT count(DISTINCT projecttitle) FROM dune.celo.dataset_agent_hackathon_v1)
       + (SELECT count(DISTINCT projecttitle) FROM rw2)
       + (SELECT count(DISTINCT CAST(agentid AS bigint)) FROM dune.celo.dataset_agents WHERE CAST(agentid AS bigint) IN (SELECT id FROM pos_ids))
-      + (SELECT count(DISTINCT CAST(agentid AS bigint)) FROM dune.celo.dataset_agents WHERE CAST(agentid AS bigint) IN (SELECT id FROM onc_ids))
+      + (SELECT count(*) FROM dune.celo.dataset_onchain_hackathon_submissions WHERE is_test = false AND duplicate_of IS NULL)
       + (SELECT count(DISTINCT project_slug) FROM dune.celo.dataset_synthesis_submissions)
       + (SELECT count(DISTINCT code) FROM dune.celo.dataset_agentic_defai_allowlist)
       + (SELECT count(DISTINCT code) FROM dune.celo.dataset_agents_at_work_allowlist)

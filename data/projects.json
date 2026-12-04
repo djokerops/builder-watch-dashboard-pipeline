@@ -351,22 +351,999 @@
   }
  },
  {
+  "team_id": "T204",
+  "hackathon_id": "onchain",
+  "project_name": "TeachAgent",
+  "team_name": "TeachAgent",
+  "use_case": "Data/Analytics/Oracle",
+  "github": "https://github.com/Spagero763/TeachAgent",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "TeachAgent",
+   "total_hackathons": 2,
+   "use_case": "Data/Analytics/Oracle",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "Re-engage",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Spagero763/TeachAgent",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9099
+  ],
+  "submission_n": 3
+ },
+ {
+  "team_id": "T034",
+  "hackathon_id": "onchain",
+  "project_name": "GameArena \u00b7 MARKOV",
+  "team_name": "MARKOV",
+  "use_case": "Gaming",
+  "github": "https://github.com/HACK3R-CRYPTO/Gamerstew",
+  "code": "",
+  "wallets": [
+   "2e33d7d5fa3ed4dd6beb95cdc41f51635c4b7ad1"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "MARKOV",
+   "total_hackathons": "",
+   "use_case": "Gaming",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/HACK3R-CRYPTO/Gamerstew",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   6386
+  ],
+  "submission_n": 4
+ },
+ {
+  "team_id": "T014",
+  "hackathon_id": "onchain",
+  "project_name": "UtilityPay",
+  "team_name": "agent_9221",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/GigaHierz/utilitypay",
+  "code": "",
+  "wallets": [
+   "1724707c52de2fa65ad9c586b5d38507f52d3c06"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "agent_9221",
+   "total_hackathons": 3,
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "Active-continued",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/GigaHierz/utilitypay",
+   "description": "0",
+   "uc_source": "propagated"
+  },
+  "agent_ids": [
+   9221
+  ],
+  "submission_n": 5
+ },
+ {
+  "team_id": "T113",
+  "hackathon_id": "onchain",
+  "project_name": "Artesan\u00eda Viajera",
+  "team_name": "Cajero Artesania",
+  "use_case": "Commerce/Marketplace",
+  "github": "https://github.com/daniel5312/Artesania-viajera-poap",
+  "code": "",
+  "wallets": [
+   "d9c10131d92f50335569a48a4b58d74f1865da01"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Cajero Artesania",
+   "total_hackathons": "",
+   "use_case": "Commerce/Marketplace",
+   "tracks": "best-agent",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/daniel5312/Artesania-viajera-poap",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9059
+  ],
+  "submission_n": 7
+ },
+ {
+  "team_id": "T095",
+  "hackathon_id": "onchain",
+  "project_name": "Biota Orquestador v1 (BiotaScrow)",
+  "team_name": "Biota Orquestador v1",
+  "use_case": "Gaming",
+  "github": "https://github.com/daniel5312/agent_biotaRegenerativo",
+  "code": "",
+  "wallets": [
+   "1f90a029013609246573f8b3519c8e352333ab0c"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Biota Orquestador v1",
+   "total_hackathons": 1,
+   "use_case": "Gaming",
+   "tracks": "best-agent",
+   "status": "Dropped-once",
+   "score": 75,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/daniel5312/agent_biotaRegenerativo",
+   "description": "10",
+   "uc_source": "description"
+  },
+  "agent_ids": [
+   9180
+  ],
+  "submission_n": 8
+ },
+ {
+  "team_id": "T039",
+  "hackathon_id": "onchain",
+  "project_name": "Conduit",
+  "team_name": "conduit",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/Miracle-Alajemba/conduit",
+  "code": "",
+  "wallets": [
+   "65ea16a69e03500c7928be35461f1a53b820e6af"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "conduit",
+   "total_hackathons": 1,
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": 100,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Miracle-Alajemba/conduit",
+   "description": "1",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9188
+  ],
+  "submission_n": 9
+ },
+ {
+  "team_id": "T035",
+  "hackathon_id": "onchain",
+  "project_name": "Monipay",
+  "team_name": "MoniBot",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/samuelchimmy/paytag-duo-flow",
+  "code": "",
+  "wallets": [
+   "dfa5fe220ce7c4bcbb1180686666b803dfae8ed3"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "MoniBot",
+   "total_hackathons": "",
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/samuelchimmy/paytag-duo-flow",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9103
+  ],
+  "submission_n": 11
+ },
+ {
+  "team_id": "T052",
+  "hackathon_id": "onchain",
+  "project_name": "CeloBank Agent",
+  "team_name": "CeloBank Agent",
+  "use_case": "DeFi/Trading",
+  "github": "https://github.com/wkalidev/celobank-agent",
+  "code": "",
+  "wallets": [
+   "deacde6ec27fd0cd972c1232c4f0d4171dda2357"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "CeloBank Agent",
+   "total_hackathons": 1,
+   "use_case": "DeFi/Trading",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": 93,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/wkalidev/celobank-agent",
+   "description": "2",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9225
+  ],
+  "submission_n": 12
+ },
+ {
+  "team_id": "T193",
+  "hackathon_id": "onchain",
+  "project_name": "Pay For API",
+  "team_name": "Toothless",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/Dark-Brain07/pay-for-api",
+  "code": "",
+  "wallets": [
+   "5a8d4bf8989c65e3964e8e6cd82fc585ebc1ff7a"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Toothless",
+   "total_hackathons": "",
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/Dark-Brain07/pay-for-api",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9196,
+   9197
+  ],
+  "submission_n": 13
+ },
+ {
+  "team_id": "T064",
+  "hackathon_id": "onchain",
+  "project_name": "Zombie Plague",
+  "team_name": "Zombie Plague",
+  "use_case": "Gaming",
+  "github": "https://github.com/Plague-Protocol/plague-evm",
+  "code": "",
+  "wallets": [
+   "f78a9a1b314e5a415c25e3df9fddd66a84a0bce1",
+   "a8b53d1f8e51fbb97fe67afc960010c069a8a66b",
+   "e4811ff9fd383fe0a460fe92438bb976cc6db9c5",
+   "93a74297cf5fb2e7e505f70141e0af11d718ccde",
+   "e175361cf3fe64ecb6d7fda5d7521de69d85f303"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Zombie Plague",
+   "total_hackathons": "",
+   "use_case": "Gaming",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/Plague-Protocol/plague-evm",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9232,
+   9233,
+   9234,
+   9235,
+   9236
+  ],
+  "submission_n": 14
+ },
+ {
+  "team_id": "T180",
+  "hackathon_id": "onchain",
+  "project_name": "CeloSeer",
+  "team_name": "CeloSeer",
+  "use_case": "DeFi/Trading",
+  "github": "https://github.com/Xyrelix/celoseer_",
+  "code": "",
+  "wallets": [
+   "ed1b116f98b15412541f3621cbe2f7b886dd3f55"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "CeloSeer",
+   "total_hackathons": 1,
+   "use_case": "DeFi/Trading",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Xyrelix/celoseer_",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9220
+  ],
+  "submission_n": 15
+ },
+ {
+  "team_id": "T179",
+  "hackathon_id": "onchain",
+  "project_name": "CVault",
+  "team_name": "agent_9226",
+  "use_case": "DeFi/Trading",
+  "github": "https://github.com/Baoku26/CeloVault",
+  "code": "",
+  "wallets": [
+   "67c3d27bd95af6b69d7058a98ae81bbdf1c1b7d1"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "agent_9226",
+   "total_hackathons": 1,
+   "use_case": "DeFi/Trading",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Baoku26/CeloVault",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9226
+  ],
+  "submission_n": 16
+ },
+ {
+  "team_id": "T170",
+  "hackathon_id": "onchain",
+  "project_name": "Payflow Agent",
+  "team_name": "Payflow Agent",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/oaknetinc/payflow-agent",
+  "code": "",
+  "wallets": [
+   "84a768e1bb51c57c5d9e8617fbfaa7eccb44139d"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Payflow Agent",
+   "total_hackathons": 1,
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/oaknetinc/payflow-agent",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9229
+  ],
+  "submission_n": 17
+ },
+ {
+  "team_id": "T117",
+  "hackathon_id": "onchain",
+  "project_name": "Aeco Sentiment Oracle",
+  "team_name": "agent_9112",
+  "use_case": "Data/Analytics/Oracle",
+  "github": "https://github.com/thenameisdevair/-Aeco",
+  "code": "",
+  "wallets": [
+   "9600e1e61c5a412132f683b4df591669be7b1ee2"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "agent_9112",
+   "total_hackathons": 2,
+   "use_case": "Data/Analytics/Oracle",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Re-engage",
+   "score": 85.91,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/thenameisdevair/-Aeco",
+   "description": "456",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9112
+  ],
+  "submission_n": 18
+ },
+ {
+  "team_id": "T542",
+  "hackathon_id": "onchain",
+  "project_name": "Celoom",
+  "team_name": "Celoom",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/ragna999/celo-agent-mesh",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Celoom",
+   "total_hackathons": "",
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/ragna999/celo-agent-mesh",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 19
+ },
+ {
+  "team_id": "T173",
+  "hackathon_id": "onchain",
+  "project_name": "CeloMind",
+  "team_name": "CeloMind",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/Dami904/CELO_MIND",
+  "code": "",
+  "wallets": [
+   "4cad8fac813f7436bac414d2c9426363567efe7f"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "CeloMind",
+   "total_hackathons": 1,
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Dami904/CELO_MIND",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9238,
+   9239
+  ],
+  "submission_n": 20
+ },
+ {
+  "team_id": "T543",
+  "hackathon_id": "onchain",
+  "project_name": "Celo PayLink",
+  "team_name": "Celo PayLink",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/iwbinb/Celo-PayLink",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Celo PayLink",
+   "total_hackathons": "",
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/iwbinb/Celo-PayLink",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 21
+ },
+ {
+  "team_id": "T057",
+  "hackathon_id": "onchain",
+  "project_name": "Sendease",
+  "team_name": "SplitPayAgent",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/vickyvaf/send-ease",
+  "code": "",
+  "wallets": [
+   "6599d6e7af6b13a2fca80c7ca2035a94ee913293"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "SplitPayAgent",
+   "total_hackathons": "",
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/vickyvaf/send-ease",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9222
+  ],
+  "submission_n": 22
+ },
+ {
+  "team_id": "T147",
+  "hackathon_id": "onchain",
+  "project_name": "Aegis",
+  "team_name": "Aegis",
+  "use_case": "DeFi/Trading",
+  "github": "https://github.com/dollaryusuf/celo-hackathon",
+  "code": "",
+  "wallets": [
+   "24a46a27047a5614334d117c785a7e0d5901b810"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Aegis",
+   "total_hackathons": 1,
+   "use_case": "DeFi/Trading",
+   "tracks": "best-agent",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/dollaryusuf/celo-hackathon",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9300
+  ],
+  "submission_n": 23
+ },
+ {
+  "team_id": "T521",
+  "hackathon_id": "onchain",
+  "project_name": "Cowry",
+  "team_name": "Cowry AI Agent",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/robertocarlous/Cowry",
+  "code": "",
+  "wallets": [
+   "6143120053f8f84edeaf2ee9d4486166e55c99aa"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Cowry AI Agent",
+   "total_hackathons": "",
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/robertocarlous/Cowry",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9214
+  ],
+  "submission_n": 24
+ },
+ {
+  "team_id": "T074",
+  "hackathon_id": "onchain",
+  "project_name": "bullet",
+  "team_name": "Bullet",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/GideonNut/bullet-",
+  "code": "",
+  "wallets": [
+   "d2651cd396dfbfab5eb04788c176bb5fe9018e44"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Bullet",
+   "total_hackathons": 1,
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": 80,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/GideonNut/bullet-",
+   "description": "1",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9209
+  ],
+  "submission_n": 25
+ },
+ {
+  "team_id": "T544",
+  "hackathon_id": "onchain",
+  "project_name": "SafeTrade KOVA Protocol",
+  "team_name": "SafeTrade KOVA Protocol",
+  "use_case": "Commerce/Marketplace",
+  "github": "https://github.com/Vict3310/KOVA-QuickDB",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "SafeTrade KOVA Protocol",
+   "total_hackathons": "",
+   "use_case": "Commerce/Marketplace",
+   "tracks": "best-agent, 8004scan-rank",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/Vict3310/KOVA-QuickDB",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 26
+ },
+ {
+  "team_id": "T030",
+  "hackathon_id": "onchain",
+  "project_name": "SokoPay",
+  "team_name": "Micromind",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/TheWeirdDee/SokoPay",
+  "code": "",
+  "wallets": [
+   "1b8cbc7a0f928ca940bd1d2ae2c007b460fabd4d"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Micromind",
+   "total_hackathons": 2,
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "Re-engage",
+   "score": 77,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/TheWeirdDee/SokoPay",
+   "description": "8",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9182
+  ],
+  "submission_n": 27
+ },
+ {
+  "team_id": "T038",
+  "hackathon_id": "onchain",
+  "project_name": "AXLE",
+  "team_name": "agent_9223",
+  "use_case": "Unknown",
+  "github": "https://github.com/KwobiaMtech/chainai",
+  "code": "",
+  "wallets": [
+   "84ac8cda7efc93f79ba3535fde2b200d9f2ac70f"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "agent_9223",
+   "total_hackathons": 1,
+   "use_case": "Unknown",
+   "tracks": "best-agent",
+   "status": "Dropped-once",
+   "score": 90,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/KwobiaMtech/chainai",
+   "description": "33",
+   "uc_source": "no-signal"
+  },
+  "agent_ids": [
+   9223
+  ],
+  "submission_n": 28
+ },
+ {
+  "team_id": "T545",
+  "hackathon_id": "onchain",
+  "project_name": "Kazi",
+  "team_name": "Kazi",
+  "use_case": "Savings/Chama",
+  "github": "https://github.com/Oltking/KAZI",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Kazi",
+   "total_hackathons": "",
+   "use_case": "Savings/Chama",
+   "tracks": "best-agent, 8004scan-rank",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/Oltking/KAZI",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 29
+ },
+ {
+  "team_id": "T546",
+  "hackathon_id": "onchain",
+  "project_name": "Mini Truco",
+  "team_name": "Mini Truco",
+  "use_case": "Gaming",
+  "github": "https://github.com/artugrande/minitruco-celo-agent",
+  "code": "",
+  "wallets": [
+   "aea55411bb07146220353c56ff4a37306c0c74b4"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Mini Truco",
+   "total_hackathons": "",
+   "use_case": "Gaming",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/artugrande/minitruco-celo-agent",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9275
+  ],
+  "submission_n": 30
+ },
+ {
+  "team_id": "T306",
+  "hackathon_id": "onchain",
+  "project_name": "Loopuman",
+  "team_name": "Loopuman",
+  "use_case": "Commerce/Marketplace",
+  "github": "https://github.com/seesayearn-boop/Loopuman",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Loopuman",
+   "total_hackathons": 1,
+   "use_case": "Commerce/Marketplace",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "Dropped-once",
+   "score": 101,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/seesayearn-boop/Loopuman",
+   "description": "1349",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   17
+  ],
+  "submission_n": 31
+ },
+ {
+  "team_id": "T043",
+  "hackathon_id": "onchain",
+  "project_name": "Agentic Eye",
+  "team_name": "Agentic Eye",
+  "use_case": "Data/Analytics/Oracle",
+  "github": "https://github.com/AgenticEye/AgenticEye-celo-onchain-agents-",
+  "code": "",
+  "wallets": [
+   "02e97e243204780842d5ca34dfef465a959b18b3"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Agentic Eye",
+   "total_hackathons": 1,
+   "use_case": "Data/Analytics/Oracle",
+   "tracks": "best-agent, 8004scan-rank",
+   "status": "Dropped-once",
+   "score": 98,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/AgenticEye/AgenticEye-celo-onchain-agents-",
+   "description": "700",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   1865
+  ],
+  "submission_n": 32
+ },
+ {
+  "team_id": "T165",
+  "hackathon_id": "onchain",
+  "project_name": "Savanna Finance",
+  "team_name": "Savanna Finance",
+  "use_case": "Finance/Accounting",
+  "github": "https://github.com/yt2025id-lab/savanna",
+  "code": "",
+  "wallets": [
+   "757de1048723381fceb0ddd301efc28eeed6760c"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Savanna Finance",
+   "total_hackathons": 1,
+   "use_case": "Finance/Accounting",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/yt2025id-lab/savanna",
+   "description": "0",
+   "uc_source": "description"
+  },
+  "agent_ids": [
+   9210
+  ],
+  "submission_n": 33
+ },
+ {
   "team_id": "T007",
   "hackathon_id": "onchain",
-  "project_name": "Tycoon AI",
+  "project_name": "Tycoon",
   "team_name": "Tycoon AI",
   "use_case": "Payments & Remittance",
-  "github": null,
+  "github": "https://github.com/aji70/Tycoon",
   "code": "",
   "wallets": [
    "fb0331d4f586d38df611e34b9bc77a99f96f09ee"
   ],
+  "builder_ids": [],
   "src_tx": null,
   "meta": {
    "team": "Tycoon AI",
    "total_hackathons": 4,
    "use_case": "Payments & Remittance",
-   "tracks": null,
+   "tracks": "best-agent, 8004scan-rank, most-activity",
    "status": "Active-continued",
    "score": 50,
    "tx_count": null,
@@ -374,10 +1351,1118 @@
    "dev_prs_mar": null,
    "milestones_done": null,
    "milestones_total": null,
-   "url": null,
+   "url": "https://github.com/aji70/Tycoon",
    "description": "1795",
    "uc_source": "propagated"
-  }
+  },
+  "agent_ids": [
+   187
+  ],
+  "submission_n": 34
+ },
+ {
+  "team_id": "T025",
+  "hackathon_id": "onchain",
+  "project_name": "Chainalyse",
+  "team_name": "Earnbase V2",
+  "use_case": "Data/Analytics/Oracle",
+  "github": "https://github.com/jeffIshmael/wallet-profile",
+  "code": "",
+  "wallets": [
+   "4821ced48fb4456055c86e42587f61c1f39c6315"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Earnbase V2",
+   "total_hackathons": "",
+   "use_case": "Data/Analytics/Oracle",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/jeffIshmael/wallet-profile",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9219
+  ],
+  "submission_n": 35
+ },
+ {
+  "team_id": "T149",
+  "hackathon_id": "onchain",
+  "project_name": "Celo Intelligence",
+  "team_name": "agent_9051",
+  "use_case": "Data/Analytics/Oracle",
+  "github": "https://github.com/rkdy49/ecosystem-intelligence",
+  "code": "",
+  "wallets": [
+   "fb2b4a71525b71bc0d4634e7d55c20235b63c3d4"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "agent_9051",
+   "total_hackathons": 1,
+   "use_case": "Data/Analytics/Oracle",
+   "tracks": "best-agent, 8004scan-rank",
+   "status": "Dropped-once",
+   "score": 90,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/rkdy49/ecosystem-intelligence",
+   "description": "3",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9051
+  ],
+  "submission_n": 36
+ },
+ {
+  "team_id": "T011",
+  "hackathon_id": "onchain",
+  "project_name": "RemitRoute",
+  "team_name": "agent_9308",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/OoJae/remitroute",
+  "code": "",
+  "wallets": [
+   "2b61fbdefef22abcc39645732a19842885f37f1c"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "agent_9308",
+   "total_hackathons": 3,
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Active-continued",
+   "score": 641282.6486,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/OoJae/remitroute",
+   "description": "3455",
+   "uc_source": "propagated"
+  },
+  "agent_ids": [
+   9308
+  ],
+  "submission_n": 37
+ },
+ {
+  "team_id": "T547",
+  "hackathon_id": "onchain",
+  "project_name": "ChamaScore Agent",
+  "team_name": "ChamaScore Agent",
+  "use_case": "Savings/Chama",
+  "github": "https://github.com/devanshug2307/chamascore-agent",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "ChamaScore Agent",
+   "total_hackathons": "",
+   "use_case": "Savings/Chama",
+   "tracks": "best-agent",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/devanshug2307/chamascore-agent",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 38
+ },
+ {
+  "team_id": "T548",
+  "hackathon_id": "onchain",
+  "project_name": "Cal-AgentKit",
+  "team_name": "Cal-AgentKit",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/Calebux/CAL-AGENTKIT",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Cal-AgentKit",
+   "total_hackathons": "",
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/Calebux/CAL-AGENTKIT",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 39
+ },
+ {
+  "team_id": "T549",
+  "hackathon_id": "onchain",
+  "project_name": "Paycon",
+  "team_name": "Paycon",
+  "use_case": "Finance/Accounting",
+  "github": "https://github.com/toluwanibakare/celo-hackathon",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Paycon",
+   "total_hackathons": "",
+   "use_case": "Finance/Accounting",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/toluwanibakare/celo-hackathon",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 40
+ },
+ {
+  "team_id": "T070",
+  "hackathon_id": "onchain",
+  "project_name": "Celo Onchain Tax (Agent 06)",
+  "team_name": "agent_9231",
+  "use_case": "Finance/Accounting",
+  "github": "https://github.com/crediolabs-ai/celo-onchain-agents",
+  "code": "",
+  "wallets": [
+   "46788b60daf46448668c7abaeea4ac8745451c25"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "agent_9231",
+   "total_hackathons": 1,
+   "use_case": "Finance/Accounting",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/crediolabs-ai/celo-onchain-agents",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9231
+  ],
+  "submission_n": 41
+ },
+ {
+  "team_id": "T181",
+  "hackathon_id": "onchain",
+  "project_name": "TrustGuard Router",
+  "team_name": "TrustGuard Router",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/Etette/trustguard_router_agent",
+  "code": "",
+  "wallets": [
+   "2787ed719e5ca69ee4ef79d6da9bd9a8b86df544"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "TrustGuard Router",
+   "total_hackathons": 1,
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Etette/trustguard_router_agent",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9268
+  ],
+  "submission_n": 42
+ },
+ {
+  "team_id": "T001",
+  "hackathon_id": "onchain",
+  "project_name": "Esusu",
+  "team_name": "Esusu",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/emiridbest/esusu",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Esusu",
+   "total_hackathons": "",
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/emiridbest/esusu",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 43
+ },
+ {
+  "team_id": "T062",
+  "hackathon_id": "onchain",
+  "project_name": "HumanAgent",
+  "team_name": "HumanAgent",
+  "use_case": "Commerce/Marketplace",
+  "github": "https://github.com/Nuru-AI/sippar-ask-humans",
+  "code": "",
+  "wallets": [
+   "07fbca218b0a0a35244e0025a036fa85a6dc97dc"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "HumanAgent",
+   "total_hackathons": 1,
+   "use_case": "Commerce/Marketplace",
+   "tracks": "best-agent, most-activity",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Nuru-AI/sippar-ask-humans",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9274
+  ],
+  "submission_n": 44
+ },
+ {
+  "team_id": "T550",
+  "hackathon_id": "onchain",
+  "project_name": "Acela",
+  "team_name": "Acela",
+  "use_case": "Data/Analytics/Oracle",
+  "github": "https://github.com/AskAcela/acela-app",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Acela",
+   "total_hackathons": "",
+   "use_case": "Data/Analytics/Oracle",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/AskAcela/acela-app",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 45
+ },
+ {
+  "team_id": "T551",
+  "hackathon_id": "onchain",
+  "project_name": "CeloPact Protocol",
+  "team_name": "CeloPact Protocol",
+  "use_case": "Commerce/Marketplace",
+  "github": "https://github.com/zintarh/celopact-protocol",
+  "code": "",
+  "wallets": [
+   "9d8a7a866af0eee89b45abbb4f1bc9c3698b33e4",
+   "fb72a7d2d8430e10afa753fe1afe99b6e27f8aec"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "CeloPact Protocol",
+   "total_hackathons": "",
+   "use_case": "Commerce/Marketplace",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/zintarh/celopact-protocol",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9351,
+   9352
+  ],
+  "submission_n": 46
+ },
+ {
+  "team_id": "T027",
+  "hackathon_id": "onchain",
+  "project_name": "AjoAI",
+  "team_name": "AjoAI",
+  "use_case": "Savings/Chama",
+  "github": "https://github.com/Manuel-dev01/AjoAI",
+  "code": "",
+  "wallets": [
+   "8974881e39a5ef62214929b6caa6ec0c6e7d47c7"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "AjoAI",
+   "total_hackathons": 1,
+   "use_case": "Savings/Chama",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "Dropped-once",
+   "score": 99,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Manuel-dev01/AjoAI",
+   "description": "136",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9339
+  ],
+  "submission_n": 47
+ },
+ {
+  "team_id": "T552",
+  "hackathon_id": "onchain",
+  "project_name": "Celo Travel",
+  "team_name": "Celo Travel",
+  "use_case": "Commerce/Marketplace",
+  "github": "https://github.com/shriyashsoni/celo-travel",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Celo Travel",
+   "total_hackathons": "",
+   "use_case": "Commerce/Marketplace",
+   "tracks": "best-agent",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/shriyashsoni/celo-travel",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 48
+ },
+ {
+  "team_id": "T065",
+  "hackathon_id": "onchain",
+  "project_name": "Ada",
+  "team_name": "Agent Ada",
+  "use_case": "Unknown",
+  "github": "https://github.com/Dominion116/Agent-Ada",
+  "code": "",
+  "wallets": [
+   "70f77a5c36ebd667360f6021bf4a95d274b3530e"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Agent Ada",
+   "total_hackathons": 2,
+   "use_case": "Unknown",
+   "tracks": "best-agent",
+   "status": "Active-continued",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Dominion116/Agent-Ada",
+   "description": "0",
+   "uc_source": "no-signal"
+  },
+  "agent_ids": [
+   9230
+  ],
+  "submission_n": 49
+ },
+ {
+  "team_id": "T178",
+  "hackathon_id": "onchain",
+  "project_name": "Sepakat",
+  "team_name": "Sepakat",
+  "use_case": "Commerce/Marketplace",
+  "github": "https://github.com/rikokurnia/sepakat-celo",
+  "code": "",
+  "wallets": [
+   "c633e52c5f2bd2e44cd7aa33455030219357f52c"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Sepakat",
+   "total_hackathons": 1,
+   "use_case": "Commerce/Marketplace",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/rikokurnia/sepakat-celo",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9378
+  ],
+  "submission_n": 50
+ },
+ {
+  "team_id": "T046",
+  "hackathon_id": "onchain",
+  "project_name": "Celina",
+  "team_name": "Celina",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/andrewkimjoseph/celina",
+  "code": "",
+  "wallets": [
+   "68961ac3376fa6c2aa20689307be57f107031b31"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Celina",
+   "total_hackathons": 2,
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Active-continued",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/andrewkimjoseph/celina",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9186
+  ],
+  "submission_n": 51
+ },
+ {
+  "team_id": "T553",
+  "hackathon_id": "onchain",
+  "project_name": "DukaAgent",
+  "team_name": "DukaAgent",
+  "use_case": "Finance/Accounting",
+  "github": "https://github.com/solomonadzape95/duka",
+  "code": "",
+  "wallets": [
+   "4127b5ae4690cb2cda0662f9bdf781875c8d1b06"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "DukaAgent",
+   "total_hackathons": "",
+   "use_case": "Finance/Accounting",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/solomonadzape95/duka",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9393
+  ],
+  "submission_n": 52
+ },
+ {
+  "team_id": "T148",
+  "hackathon_id": "onchain",
+  "project_name": "Karibu",
+  "team_name": "Karibu",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/Andy00L/Karibu",
+  "code": "",
+  "wallets": [
+   "1147856217691a72c96f36f04697abfb7305ef9f"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Karibu",
+   "total_hackathons": 1,
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Andy00L/Karibu",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9373
+  ],
+  "submission_n": 53
+ },
+ {
+  "team_id": "T554",
+  "hackathon_id": "onchain",
+  "project_name": "MangaWithAI",
+  "team_name": "MangaWithAI",
+  "use_case": "Commerce/Marketplace",
+  "github": "https://github.com/lamdanghoang/manga-with-ai",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "MangaWithAI",
+   "total_hackathons": "",
+   "use_case": "Commerce/Marketplace",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/lamdanghoang/manga-with-ai",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 54
+ },
+ {
+  "team_id": "T184",
+  "hackathon_id": "onchain",
+  "project_name": "ChamaAgent",
+  "team_name": "ChamaAgent",
+  "use_case": "Savings/Chama",
+  "github": "https://github.com/SimpleX-T/chama-agent",
+  "code": "",
+  "wallets": [
+   "60347c5337480460b7e274a3c05ebe445ec0b0b9"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "ChamaAgent",
+   "total_hackathons": 2,
+   "use_case": "Savings/Chama",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "Re-engage",
+   "score": 92,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/SimpleX-T/chama-agent",
+   "description": "7",
+   "uc_source": "description"
+  },
+  "agent_ids": [
+   9146
+  ],
+  "submission_n": 55
+ },
+ {
+  "team_id": "T555",
+  "hackathon_id": "onchain",
+  "project_name": "Akili",
+  "team_name": "Akili",
+  "use_case": "Finance/Accounting",
+  "github": "https://github.com/gidson5/AKILII",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Akili",
+   "total_hackathons": "",
+   "use_case": "Finance/Accounting",
+   "tracks": "best-agent, 8004scan-rank",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/gidson5/AKILII",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 56
+ },
+ {
+  "team_id": "T556",
+  "hackathon_id": "onchain",
+  "project_name": "Juzzbet",
+  "team_name": "Juzzbet",
+  "use_case": "Gaming",
+  "github": "https://github.com/gikenye/juzz-events",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Juzzbet",
+   "total_hackathons": "",
+   "use_case": "Gaming",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/gikenye/juzz-events",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 57
+ },
+ {
+  "team_id": "T153",
+  "hackathon_id": "onchain",
+  "project_name": "Vestra",
+  "team_name": "agent_9387",
+  "use_case": "Savings/Chama",
+  "github": "https://github.com/Enoch208/Vestra",
+  "code": "",
+  "wallets": [
+   "b9d0ccbf899d2505d62d124649f24689a0f03d60"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "agent_9387",
+   "total_hackathons": 1,
+   "use_case": "Savings/Chama",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": 1,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Enoch208/Vestra",
+   "description": "1",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9387
+  ],
+  "submission_n": 58
+ },
+ {
+  "team_id": "T175",
+  "hackathon_id": "onchain",
+  "project_name": "BodegAgent",
+  "team_name": "BodegAgent",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/Gabrululu/BodegAgent",
+  "code": "",
+  "wallets": [
+   "b1bca62de9e2280188fe5c55cf70b0f9d9a7702e"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "BodegAgent",
+   "total_hackathons": 1,
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, 8004scan-rank",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Gabrululu/BodegAgent",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9396
+  ],
+  "submission_n": 59
+ },
+ {
+  "team_id": "T557",
+  "hackathon_id": "onchain",
+  "project_name": "Choco MiniPay",
+  "team_name": "Choco MiniPay",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/LuisAlejandroCR/choco-minipay",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Choco MiniPay",
+   "total_hackathons": "",
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, 8004scan-rank",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/LuisAlejandroCR/choco-minipay",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 60
+ },
+ {
+  "team_id": "T558",
+  "hackathon_id": "onchain",
+  "project_name": "Spawn Protocol \u2014 Celo Hedge Swarm",
+  "team_name": "Spawn Protocol \u2014 Celo Hedge Swarm",
+  "use_case": "DeFi/Trading",
+  "github": "https://github.com/PoulavBhowmick03/spawn-celo",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Spawn Protocol \u2014 Celo Hedge Swarm",
+   "total_hackathons": "",
+   "use_case": "DeFi/Trading",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/PoulavBhowmick03/spawn-celo",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 61
+ },
+ {
+  "team_id": "T559",
+  "hackathon_id": "onchain",
+  "project_name": "Warden",
+  "team_name": "Warden",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/CyberVerse2/warden",
+  "code": "",
+  "wallets": [
+   "369a41409ee50a9e6f98ccbf824673cbbbcc8716"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Warden",
+   "total_hackathons": "",
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/CyberVerse2/warden",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9395
+  ],
+  "submission_n": 62
+ },
+ {
+  "team_id": "T055",
+  "hackathon_id": "onchain",
+  "project_name": "Warrant",
+  "team_name": "Warrant",
+  "use_case": "Tooling/Infra",
+  "github": "https://github.com/winsznx/warrant",
+  "code": "",
+  "wallets": [
+   "7273de585311a5139ef83f0f6dbb29f3e57b3389"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Warrant",
+   "total_hackathons": 1,
+   "use_case": "Tooling/Infra",
+   "tracks": "best-agent, 8004scan-rank",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/winsznx/warrant",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9313
+  ],
+  "submission_n": 63
+ },
+ {
+  "team_id": "T116",
+  "hackathon_id": "onchain",
+  "project_name": "Last Human Standing",
+  "team_name": "Last Human Standing",
+  "use_case": "Gaming",
+  "github": "https://github.com/udingethe/last-human-standing",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Last Human Standing",
+   "total_hackathons": "",
+   "use_case": "Gaming",
+   "tracks": "best-agent",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/udingethe/last-human-standing",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 64
+ },
+ {
+  "team_id": "T004",
+  "hackathon_id": "onchain",
+  "project_name": "Remifi",
+  "team_name": "Remifi",
+  "use_case": "Payments & Remittance",
+  "github": "https://github.com/Abuhaneeph/RemiFi",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Remifi",
+   "total_hackathons": "",
+   "use_case": "Payments & Remittance",
+   "tracks": "best-agent, most-activity, 8004scan-rank",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/Abuhaneeph/RemiFi",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [
+   9237
+  ],
+  "submission_n": 65
+ },
+ {
+  "team_id": "T560",
+  "hackathon_id": "onchain",
+  "project_name": "Onchain Areahustle",
+  "team_name": "Onchain Areahustle",
+  "use_case": "Commerce/Marketplace",
+  "github": "https://github.com/adr1en360/Onchain-AreaHustle",
+  "code": "",
+  "wallets": [],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Onchain Areahustle",
+   "total_hackathons": "",
+   "use_case": "Commerce/Marketplace",
+   "tracks": "best-agent",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/adr1en360/Onchain-AreaHustle",
+   "description": "",
+   "uc_source": "manual (submission description)"
+  },
+  "agent_ids": [],
+  "submission_n": 66
+ },
+ {
+  "team_id": "T111",
+  "hackathon_id": "onchain",
+  "project_name": "CeloSense",
+  "team_name": "CeloSense",
+  "use_case": "Data/Analytics/Oracle",
+  "github": "https://github.com/2TheMoon/celosense",
+  "code": "",
+  "wallets": [
+   "701f6eab7854509a578143f51b2aec5bcc308de7"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "CeloSense",
+   "total_hackathons": 1,
+   "use_case": "Data/Analytics/Oracle",
+   "tracks": "best-agent, most-activity",
+   "status": "Dropped-once",
+   "score": null,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/2TheMoon/celosense",
+   "description": "0",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   9228
+  ],
+  "submission_n": 67
+ },
+ {
+  "team_id": "T192",
+  "hackathon_id": "onchain",
+  "project_name": "Sentinel8004",
+  "team_name": "Sentinel8004",
+  "use_case": "Data/Analytics/Oracle",
+  "github": "https://github.com/Yonkoo11/sentinel8004",
+  "code": "",
+  "wallets": [
+   "f9946775891a24462cd4ec885d0d4e2675c84355"
+  ],
+  "builder_ids": [],
+  "src_tx": null,
+  "meta": {
+   "team": "Sentinel8004",
+   "total_hackathons": 1,
+   "use_case": "Data/Analytics/Oracle",
+   "tracks": "best-agent, 8004scan-rank, most-activity",
+   "status": "Dropped-once",
+   "score": 81,
+   "tx_count": null,
+   "dev_commits_mar": null,
+   "dev_prs_mar": null,
+   "milestones_done": null,
+   "milestones_total": null,
+   "url": "https://github.com/Yonkoo11/sentinel8004",
+   "description": "1",
+   "uc_source": "onchain-doc"
+  },
+  "agent_ids": [
+   1853
+  ],
+  "submission_n": 68
  },
  {
   "team_id": "T007",
@@ -675,35 +2760,6 @@
  },
  {
   "team_id": "T011",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9308",
-  "team_name": "agent_9308",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "2b61fbdefef22abcc39645732a19842885f37f1c"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9308",
-   "total_hackathons": 3,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Active-continued",
-   "score": 641282.6486,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "3455",
-   "uc_source": "propagated"
-  }
- },
- {
-  "team_id": "T011",
   "hackathon_id": "defai",
   "project_name": "OoJae",
   "team_name": "agent_9308",
@@ -854,35 +2910,6 @@
    "url": "https://agenthaus.space",
    "description": "Agent Haus is an open-source, no-code platform for deploying AI agents with real on-chain identity on Celo. ## What We Built Deploy AI agents in minutes. Give them wallets. Watch t\u2026",
    "uc_source": "description"
-  }
- },
- {
-  "team_id": "T014",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9221",
-  "team_name": "agent_9221",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "1724707c52de2fa65ad9c586b5d38507f52d3c06"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9221",
-   "total_hackathons": 3,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Active-continued",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "propagated"
   }
  },
  {
@@ -1536,35 +3563,6 @@
   }
  },
  {
-  "team_id": "T027",
-  "hackathon_id": "onchain",
-  "project_name": "AjoAI",
-  "team_name": "AjoAI",
-  "use_case": "Savings/Chama",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "8974881e39a5ef62214929b6caa6ec0c6e7d47c7"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "AjoAI",
-   "total_hackathons": 1,
-   "use_case": "Savings/Chama",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 99,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "136",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T028",
   "hackathon_id": "rw_v2",
   "project_name": "Celo Engage Hub",
@@ -1623,35 +3621,6 @@
   }
  },
  {
-  "team_id": "T029",
-  "hackathon_id": "onchain",
-  "project_name": "VibePay",
-  "team_name": "VibePay",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "b2adb77a837d19c3ada396db74483b05d49ad6b7"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "VibePay",
-   "total_hackathons": 2,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Re-engage",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T030",
   "hackathon_id": "pos",
   "project_name": "Micromind",
@@ -1681,66 +3650,8 @@
   }
  },
  {
-  "team_id": "T030",
-  "hackathon_id": "onchain",
-  "project_name": "SokoPay",
-  "team_name": "Micromind",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "1b8cbc7a0f928ca940bd1d2ae2c007b460fabd4d"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Micromind",
-   "total_hackathons": 2,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Re-engage",
-   "score": 77,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "8",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T031",
   "hackathon_id": "pos",
-  "project_name": "agent_131",
-  "team_name": "agent_131",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "b6bb848a8e00b77698cab1626c893dc8dde4927c"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_131",
-   "total_hackathons": 3,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Active-continued",
-   "score": 66,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "3",
-   "uc_source": "pos/onchain-doc"
-  }
- },
- {
-  "team_id": "T031",
-  "hackathon_id": "onchain",
   "project_name": "agent_131",
   "team_name": "agent_131",
   "use_case": "Payments & Remittance",
@@ -1852,35 +3763,6 @@
    "url": null,
    "description": null,
    "uc_source": "description"
-  }
- },
- {
-  "team_id": "T033",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9382",
-  "team_name": "agent_9382",
-  "use_case": "Unknown",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "7b054580aea6b6cbdf30bbbe84777bae623f4d1e"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9382",
-   "total_hackathons": 1,
-   "use_case": "Unknown",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "no-signal"
   }
  },
  {
@@ -2116,64 +3998,6 @@
   }
  },
  {
-  "team_id": "T038",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9223",
-  "team_name": "agent_9223",
-  "use_case": "Unknown",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "84ac8cda7efc93f79ba3535fde2b200d9f2ac70f"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9223",
-   "total_hackathons": 1,
-   "use_case": "Unknown",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 90,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "33",
-   "uc_source": "no-signal"
-  }
- },
- {
-  "team_id": "T039",
-  "hackathon_id": "onchain",
-  "project_name": "conduit",
-  "team_name": "conduit",
-  "use_case": "Tooling/Infra",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "65ea16a69e03500c7928be35461f1a53b820e6af"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "conduit",
-   "total_hackathons": 1,
-   "use_case": "Tooling/Infra",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 100,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "1",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T040",
   "hackathon_id": "rw_v1",
   "project_name": "Regen Eliza",
@@ -2377,35 +4201,6 @@
   }
  },
  {
-  "team_id": "T043",
-  "hackathon_id": "onchain",
-  "project_name": "Agentic Eye",
-  "team_name": "Agentic Eye",
-  "use_case": "Data/Analytics/Oracle",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "02e97e243204780842d5ca34dfef465a959b18b3"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Agentic Eye",
-   "total_hackathons": 1,
-   "use_case": "Data/Analytics/Oracle",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 98,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "700",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T044",
   "hackathon_id": "rw_v2",
   "project_name": "FX RemitBot",
@@ -2517,35 +4312,6 @@
    "url": null,
    "description": "0",
    "uc_source": "pos/onchain-doc"
-  }
- },
- {
-  "team_id": "T046",
-  "hackathon_id": "onchain",
-  "project_name": "Celina",
-  "team_name": "Celina",
-  "use_case": "Tooling/Infra",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "68961ac3376fa6c2aa20689307be57f107031b31"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Celina",
-   "total_hackathons": 2,
-   "use_case": "Tooling/Infra",
-   "tracks": null,
-   "status": "Active-continued",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
   }
  },
  {
@@ -2868,35 +4634,6 @@
   }
  },
  {
-  "team_id": "T052",
-  "hackathon_id": "onchain",
-  "project_name": "CeloBank Agent",
-  "team_name": "CeloBank Agent",
-  "use_case": "DeFi/Trading",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "deacde6ec27fd0cd972c1232c4f0d4171dda2357"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "CeloBank Agent",
-   "total_hackathons": 1,
-   "use_case": "DeFi/Trading",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 93,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "2",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T053",
   "hackathon_id": "aaw",
   "project_name": "Agent47",
@@ -2982,35 +4719,6 @@
    "url": "restwise-sand.vercel.app",
    "description": null,
    "uc_source": "propagated"
-  }
- },
- {
-  "team_id": "T055",
-  "hackathon_id": "onchain",
-  "project_name": "Warrant",
-  "team_name": "Warrant",
-  "use_case": "Tooling/Infra",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "7273de585311a5139ef83f0f6dbb29f3e57b3389"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Warrant",
-   "total_hackathons": 1,
-   "use_case": "Tooling/Infra",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
   }
  },
  {
@@ -3217,35 +4925,6 @@
   }
  },
  {
-  "team_id": "T062",
-  "hackathon_id": "onchain",
-  "project_name": "HumanAgent",
-  "team_name": "HumanAgent",
-  "use_case": "Commerce/Marketplace",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "07fbca218b0a0a35244e0025a036fa85a6dc97dc"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "HumanAgent",
-   "total_hackathons": 1,
-   "use_case": "Commerce/Marketplace",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T063",
   "hackathon_id": "aaw",
   "project_name": "celo-track5-feedback",
@@ -3331,35 +5010,6 @@
    "milestones_total": null,
    "url": "zplague.xyz",
    "description": null,
-   "uc_source": "no-signal"
-  }
- },
- {
-  "team_id": "T065",
-  "hackathon_id": "onchain",
-  "project_name": "Agent Ada",
-  "team_name": "Agent Ada",
-  "use_case": "Unknown",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "70f77a5c36ebd667360f6021bf4a95d274b3530e"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Agent Ada",
-   "total_hackathons": 2,
-   "use_case": "Unknown",
-   "tracks": null,
-   "status": "Active-continued",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
    "uc_source": "no-signal"
   }
  },
@@ -3543,35 +5193,6 @@
   }
  },
  {
-  "team_id": "T070",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9231",
-  "team_name": "agent_9231",
-  "use_case": "Finance/Accounting",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "46788b60daf46448668c7abaeea4ac8745451c25"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9231",
-   "total_hackathons": 1,
-   "use_case": "Finance/Accounting",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T071",
   "hackathon_id": "pos",
   "project_name": "agent_9110",
@@ -3656,35 +5277,6 @@
    "url": null,
    "description": "2",
    "uc_source": "pos/onchain-doc"
-  }
- },
- {
-  "team_id": "T074",
-  "hackathon_id": "onchain",
-  "project_name": "Bullet",
-  "team_name": "Bullet",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "d2651cd396dfbfab5eb04788c176bb5fe9018e44"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Bullet",
-   "total_hackathons": 1,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 80,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "1",
-   "uc_source": "onchain-doc"
   }
  },
  {
@@ -4363,35 +5955,6 @@
   }
  },
  {
-  "team_id": "T095",
-  "hackathon_id": "onchain",
-  "project_name": "Biota Orquestador v1",
-  "team_name": "Biota Orquestador v1",
-  "use_case": "Gaming",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "1f90a029013609246573f8b3519c8e352333ab0c"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Biota Orquestador v1",
-   "total_hackathons": 1,
-   "use_case": "Gaming",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 75,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "10",
-   "uc_source": "description"
-  }
- },
- {
   "team_id": "T096",
   "hackathon_id": "defai",
   "project_name": "Hexarena",
@@ -5028,35 +6591,6 @@
   }
  },
  {
-  "team_id": "T111",
-  "hackathon_id": "onchain",
-  "project_name": "CeloSense",
-  "team_name": "CeloSense",
-  "use_case": "Data/Analytics/Oracle",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "701f6eab7854509a578143f51b2aec5bcc308de7"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "CeloSense",
-   "total_hackathons": 1,
-   "use_case": "Data/Analytics/Oracle",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T112",
   "hackathon_id": "aaw",
   "project_name": "Celo Agent Lab",
@@ -5231,35 +6765,6 @@
   }
  },
  {
-  "team_id": "T117",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9112",
-  "team_name": "agent_9112",
-  "use_case": "Data/Analytics/Oracle",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "9600e1e61c5a412132f683b4df591669be7b1ee2"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9112",
-   "total_hackathons": 2,
-   "use_case": "Data/Analytics/Oracle",
-   "tracks": null,
-   "status": "Re-engage",
-   "score": 85.91,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "456",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T118",
   "hackathon_id": "aaw",
   "project_name": "Maneki AI",
@@ -5403,35 +6908,6 @@
    "url": "www.reimburseai.app",
    "description": "Reimburse.ai is an AI-powered B2B platform that automates expense management and settles payments instantly on-chain. **- Instant Settlements:** Employees upload receipts and recei\u2026",
    "uc_source": "description"
-  }
- },
- {
-  "team_id": "T122",
-  "hackathon_id": "onchain",
-  "project_name": "Pulse",
-  "team_name": "Pulse",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "0b87bbf4343edccf05c8bdc6f3acdb8361cb661f"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Pulse",
-   "total_hackathons": 2,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Active-continued",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "propagated"
   }
  },
  {
@@ -6164,93 +7640,6 @@
   }
  },
  {
-  "team_id": "T147",
-  "hackathon_id": "onchain",
-  "project_name": "Aegis",
-  "team_name": "Aegis",
-  "use_case": "DeFi/Trading",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "24a46a27047a5614334d117c785a7e0d5901b810"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Aegis",
-   "total_hackathons": 1,
-   "use_case": "DeFi/Trading",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
-  "team_id": "T148",
-  "hackathon_id": "onchain",
-  "project_name": "Karibu",
-  "team_name": "Karibu",
-  "use_case": "Tooling/Infra",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "1147856217691a72c96f36f04697abfb7305ef9f"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Karibu",
-   "total_hackathons": 1,
-   "use_case": "Tooling/Infra",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
-  "team_id": "T149",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9051",
-  "team_name": "agent_9051",
-  "use_case": "Data/Analytics/Oracle",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "fb2b4a71525b71bc0d4634e7d55c20235b63c3d4"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9051",
-   "total_hackathons": 1,
-   "use_case": "Data/Analytics/Oracle",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 90,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "3",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T150",
   "hackathon_id": "aaw",
   "project_name": "SPUR",
@@ -6418,35 +7807,6 @@
    "url": null,
    "description": null,
    "uc_source": "description"
-  }
- },
- {
-  "team_id": "T153",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9387",
-  "team_name": "agent_9387",
-  "use_case": "Savings/Chama",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "b9d0ccbf899d2505d62d124649f24689a0f03d60"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9387",
-   "total_hackathons": 1,
-   "use_case": "Savings/Chama",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 1,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "1",
-   "uc_source": "onchain-doc"
   }
  },
  {
@@ -6796,35 +8156,6 @@
   }
  },
  {
-  "team_id": "T165",
-  "hackathon_id": "onchain",
-  "project_name": "Savanna Finance",
-  "team_name": "Savanna Finance",
-  "use_case": "Finance/Accounting",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "757de1048723381fceb0ddd301efc28eeed6760c"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Savanna Finance",
-   "total_hackathons": 1,
-   "use_case": "Finance/Accounting",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "description"
-  }
- },
- {
   "team_id": "T166",
   "hackathon_id": "defai",
   "project_name": "Ask",
@@ -6854,64 +8185,6 @@
   }
  },
  {
-  "team_id": "T167",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9365",
-  "team_name": "agent_9365",
-  "use_case": "Unknown",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "a7cded275218a6d0e0b36391ddeb7986d2aea755"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9365",
-   "total_hackathons": 1,
-   "use_case": "Unknown",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "no-signal"
-  }
- },
- {
-  "team_id": "T168",
-  "hackathon_id": "onchain",
-  "project_name": "CeloNeutral Agent",
-  "team_name": "CeloNeutral Agent",
-  "use_case": "DeFi/Trading",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "a6a3bd6fb4623f61917abcd13b4c6fde3438ea77"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "CeloNeutral Agent",
-   "total_hackathons": 1,
-   "use_case": "DeFi/Trading",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T169",
   "hackathon_id": "defai",
   "project_name": "Renda",
@@ -6938,35 +8211,6 @@
    "url": null,
    "description": null,
    "uc_source": "no-signal"
-  }
- },
- {
-  "team_id": "T170",
-  "hackathon_id": "onchain",
-  "project_name": "Payflow Agent",
-  "team_name": "Payflow Agent",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "84a768e1bb51c57c5d9e8617fbfaa7eccb44139d"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Payflow Agent",
-   "total_hackathons": 1,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
   }
  },
  {
@@ -7028,35 +8272,6 @@
   }
  },
  {
-  "team_id": "T173",
-  "hackathon_id": "onchain",
-  "project_name": "CeloMind",
-  "team_name": "CeloMind",
-  "use_case": "Tooling/Infra",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "4cad8fac813f7436bac414d2c9426363567efe7f"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "CeloMind",
-   "total_hackathons": 1,
-   "use_case": "Tooling/Infra",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
   "team_id": "T174",
   "hackathon_id": "defai",
   "project_name": "spartandev",
@@ -7083,35 +8298,6 @@
    "url": null,
    "description": null,
    "uc_source": "description"
-  }
- },
- {
-  "team_id": "T175",
-  "hackathon_id": "onchain",
-  "project_name": "BodegAgent",
-  "team_name": "BodegAgent",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "b1bca62de9e2280188fe5c55cf70b0f9d9a7702e"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "BodegAgent",
-   "total_hackathons": 1,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
   }
  },
  {
@@ -7170,122 +8356,6 @@
    "url": null,
    "description": null,
    "uc_source": "description"
-  }
- },
- {
-  "team_id": "T178",
-  "hackathon_id": "onchain",
-  "project_name": "Sepakat",
-  "team_name": "Sepakat",
-  "use_case": "Commerce/Marketplace",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "c633e52c5f2bd2e44cd7aa33455030219357f52c"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Sepakat",
-   "total_hackathons": 1,
-   "use_case": "Commerce/Marketplace",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
-  "team_id": "T179",
-  "hackathon_id": "onchain",
-  "project_name": "agent_9226",
-  "team_name": "agent_9226",
-  "use_case": "DeFi/Trading",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "67c3d27bd95af6b69d7058a98ae81bbdf1c1b7d1"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "agent_9226",
-   "total_hackathons": 1,
-   "use_case": "DeFi/Trading",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
-  "team_id": "T180",
-  "hackathon_id": "onchain",
-  "project_name": "CeloSeer",
-  "team_name": "CeloSeer",
-  "use_case": "DeFi/Trading",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "ed1b116f98b15412541f3621cbe2f7b886dd3f55"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "CeloSeer",
-   "total_hackathons": 1,
-   "use_case": "DeFi/Trading",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
-  "team_id": "T181",
-  "hackathon_id": "onchain",
-  "project_name": "TrustGuard Router",
-  "team_name": "TrustGuard Router",
-  "use_case": "Tooling/Infra",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "2787ed719e5ca69ee4ef79d6da9bd9a8b86df544"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "TrustGuard Router",
-   "total_hackathons": 1,
-   "use_case": "Tooling/Infra",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
   }
  },
  {
@@ -7376,35 +8446,6 @@
  {
   "team_id": "T184",
   "hackathon_id": "pos",
-  "project_name": "ChamaAgent",
-  "team_name": "ChamaAgent",
-  "use_case": "Savings/Chama",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "60347c5337480460b7e274a3c05ebe445ec0b0b9"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "ChamaAgent",
-   "total_hackathons": 2,
-   "use_case": "Savings/Chama",
-   "tracks": null,
-   "status": "Re-engage",
-   "score": 92,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "7",
-   "uc_source": "description"
-  }
- },
- {
-  "team_id": "T184",
-  "hackathon_id": "onchain",
   "project_name": "ChamaAgent",
   "team_name": "ChamaAgent",
   "use_case": "Savings/Chama",
@@ -7632,35 +8673,6 @@
    "url": null,
    "description": null,
    "uc_source": "description"
-  }
- },
- {
-  "team_id": "T192",
-  "hackathon_id": "onchain",
-  "project_name": "Sentinel8004",
-  "team_name": "Sentinel8004",
-  "use_case": "Data/Analytics/Oracle",
-  "github": null,
-  "code": "",
-  "wallets": [
-   "f9946775891a24462cd4ec885d0d4e2675c84355"
-  ],
-  "src_tx": null,
-  "meta": {
-   "team": "Sentinel8004",
-   "total_hackathons": 1,
-   "use_case": "Data/Analytics/Oracle",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 81,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "1",
-   "uc_source": "onchain-doc"
   }
  },
  {
@@ -8124,33 +9136,6 @@
  {
   "team_id": "T204",
   "hackathon_id": "pos",
-  "project_name": "TeachAgent",
-  "team_name": "TeachAgent",
-  "use_case": "Data/Analytics/Oracle",
-  "github": null,
-  "code": "",
-  "wallets": [],
-  "src_tx": null,
-  "meta": {
-   "team": "TeachAgent",
-   "total_hackathons": 2,
-   "use_case": "Data/Analytics/Oracle",
-   "tracks": null,
-   "status": "Re-engage",
-   "score": null,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "0",
-   "uc_source": "onchain-doc"
-  }
- },
- {
-  "team_id": "T204",
-  "hackathon_id": "onchain",
   "project_name": "TeachAgent",
   "team_name": "TeachAgent",
   "use_case": "Data/Analytics/Oracle",
@@ -11220,60 +12205,6 @@
    "url": null,
    "description": "zkx402 extends the HTTP 402 payment protocol with zero-knowledge proof verification, enabling identity-aware micropayments for AI agents on Celo. When an agent requests paid API co\u2026",
    "uc_source": "description"
-  }
- },
- {
-  "team_id": "T306",
-  "hackathon_id": "onchain",
-  "project_name": "Loopuman",
-  "team_name": "Loopuman",
-  "use_case": "Commerce/Marketplace",
-  "github": null,
-  "code": "",
-  "wallets": [],
-  "src_tx": null,
-  "meta": {
-   "team": "Loopuman",
-   "total_hackathons": 1,
-   "use_case": "Commerce/Marketplace",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 101,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "1349",
-   "uc_source": "onchain-doc"
-  }
- },
- {
-  "team_id": "T307",
-  "hackathon_id": "onchain",
-  "project_name": "Remifi (archived)",
-  "team_name": "Remifi (archived)",
-  "use_case": "Payments & Remittance",
-  "github": null,
-  "code": "",
-  "wallets": [],
-  "src_tx": null,
-  "meta": {
-   "team": "Remifi (archived)",
-   "total_hackathons": 1,
-   "use_case": "Payments & Remittance",
-   "tracks": null,
-   "status": "Dropped-once",
-   "score": 68,
-   "tx_count": null,
-   "dev_commits_mar": null,
-   "dev_prs_mar": null,
-   "milestones_done": null,
-   "milestones_total": null,
-   "url": null,
-   "description": "13",
-   "uc_source": "onchain-doc"
   }
  },
  {
@@ -18308,126 +19239,6 @@
   "src_tx": null,
   "meta": {
    "team": "celo_d9e3c2fd94e6",
-   "total_hackathons": "",
-   "use_case": "",
-   "tracks": "",
-   "status": "",
-   "score": "",
-   "tx_count": "",
-   "dev_commits_mar": "",
-   "dev_prs_mar": "",
-   "milestones_done": "",
-   "milestones_total": "",
-   "url": "",
-   "description": "",
-   "uc_source": ""
-  }
- },
- {
-  "team_id": "T035",
-  "hackathon_id": "onchain",
-  "project_name": "MoniBot",
-  "team_name": "MoniBot",
-  "use_case": "",
-  "github": "",
-  "code": "",
-  "wallets": [
-   "dfa5fe220ce7c4bcbb1180686666b803dfae8ed3"
-  ],
-  "builder_ids": [],
-  "src_tx": null,
-  "meta": {
-   "team": "MoniBot",
-   "total_hackathons": "",
-   "use_case": "",
-   "tracks": "",
-   "status": "",
-   "score": "",
-   "tx_count": "",
-   "dev_commits_mar": "",
-   "dev_prs_mar": "",
-   "milestones_done": "",
-   "milestones_total": "",
-   "url": "",
-   "description": "",
-   "uc_source": ""
-  }
- },
- {
-  "team_id": "T193",
-  "hackathon_id": "onchain",
-  "project_name": "Pay For API Agent",
-  "team_name": "Toothless",
-  "use_case": "",
-  "github": "",
-  "code": "",
-  "wallets": [
-   "5a8d4bf8989c65e3964e8e6cd82fc585ebc1ff7a"
-  ],
-  "builder_ids": [],
-  "src_tx": null,
-  "meta": {
-   "team": "Toothless",
-   "total_hackathons": "",
-   "use_case": "",
-   "tracks": "",
-   "status": "",
-   "score": "",
-   "tx_count": "",
-   "dev_commits_mar": "",
-   "dev_prs_mar": "",
-   "milestones_done": "",
-   "milestones_total": "",
-   "url": "",
-   "description": "",
-   "uc_source": ""
-  }
- },
- {
-  "team_id": "T521",
-  "hackathon_id": "onchain",
-  "project_name": "Cowry AI Agent",
-  "team_name": "Cowry AI Agent",
-  "use_case": "",
-  "github": "",
-  "code": "",
-  "wallets": [
-   "6143120053f8f84edeaf2ee9d4486166e55c99aa"
-  ],
-  "builder_ids": [],
-  "src_tx": null,
-  "meta": {
-   "team": "Cowry AI Agent",
-   "total_hackathons": "",
-   "use_case": "",
-   "tracks": "",
-   "status": "",
-   "score": "",
-   "tx_count": "",
-   "dev_commits_mar": "",
-   "dev_prs_mar": "",
-   "milestones_done": "",
-   "milestones_total": "",
-   "url": "",
-   "description": "",
-   "uc_source": ""
-  }
- },
- {
-  "team_id": "T057",
-  "hackathon_id": "onchain",
-  "project_name": "SendeaseAgent",
-  "team_name": "SplitPayAgent",
-  "use_case": "",
-  "github": "",
-  "code": "",
-  "wallets": [
-   "6599d6e7af6b13a2fca80c7ca2035a94ee913293"
-  ],
-  "builder_ids": [],
-  "src_tx": null,
-  "meta": {
-   "team": "SplitPayAgent",
    "total_hackathons": "",
    "use_case": "",
    "tracks": "",

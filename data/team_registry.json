@@ -582,7 +582,11 @@
   "wallets": [
    "376dcf3b73978bb4f5c37646483f247007e884fd",
    "b895af9aa23451314601822b403e4e6f7456e950",
-   "f78a9a1b314e5a415c25e3df9fddd66a84a0bce1"
+   "f78a9a1b314e5a415c25e3df9fddd66a84a0bce1",
+   "a8b53d1f8e51fbb97fe67afc960010c069a8a66b",
+   "e4811ff9fd383fe0a460fe92438bb976cc6db9c5",
+   "93a74297cf5fb2e7e505f70141e0af11d718ccde",
+   "e175361cf3fe64ecb6d7fda5d7521de69d85f303"
   ]
  },
  "T065": {
@@ -3984,6 +3988,110 @@
   "codes": [
    "celo_1fe2e5688c2c"
   ],
+  "wallets": []
+ },
+ "T542": {
+  "name": "Celoom",
+  "codes": [],
+  "wallets": []
+ },
+ "T543": {
+  "name": "Celo PayLink",
+  "codes": [],
+  "wallets": []
+ },
+ "T544": {
+  "name": "SafeTrade KOVA Protocol",
+  "codes": [],
+  "wallets": []
+ },
+ "T545": {
+  "name": "Kazi",
+  "codes": [],
+  "wallets": []
+ },
+ "T546": {
+  "name": "Mini Truco",
+  "codes": [],
+  "wallets": [
+   "aea55411bb07146220353c56ff4a37306c0c74b4"
+  ]
+ },
+ "T547": {
+  "name": "ChamaScore Agent",
+  "codes": [],
+  "wallets": []
+ },
+ "T548": {
+  "name": "Cal-AgentKit",
+  "codes": [],
+  "wallets": []
+ },
+ "T549": {
+  "name": "Paycon",
+  "codes": [],
+  "wallets": []
+ },
+ "T550": {
+  "name": "Acela",
+  "codes": [],
+  "wallets": []
+ },
+ "T551": {
+  "name": "CeloPact Protocol",
+  "codes": [],
+  "wallets": [
+   "9d8a7a866af0eee89b45abbb4f1bc9c3698b33e4",
+   "fb72a7d2d8430e10afa753fe1afe99b6e27f8aec"
+  ]
+ },
+ "T552": {
+  "name": "Celo Travel",
+  "codes": [],
+  "wallets": []
+ },
+ "T553": {
+  "name": "DukaAgent",
+  "codes": [],
+  "wallets": [
+   "4127b5ae4690cb2cda0662f9bdf781875c8d1b06"
+  ]
+ },
+ "T554": {
+  "name": "MangaWithAI",
+  "codes": [],
+  "wallets": []
+ },
+ "T555": {
+  "name": "Akili",
+  "codes": [],
+  "wallets": []
+ },
+ "T556": {
+  "name": "Juzzbet",
+  "codes": [],
+  "wallets": []
+ },
+ "T557": {
+  "name": "Choco MiniPay",
+  "codes": [],
+  "wallets": []
+ },
+ "T558": {
+  "name": "Spawn Protocol \u2014 Celo Hedge Swarm",
+  "codes": [],
+  "wallets": []
+ },
+ "T559": {
+  "name": "Warden",
+  "codes": [],
+  "wallets": [
+   "369a41409ee50a9e6f98ccbf824673cbbbcc8716"
+  ]
+ },
+ "T560": {
+  "name": "Onchain Areahustle",
+  "codes": [],
   "wallets": []
  }
 }
