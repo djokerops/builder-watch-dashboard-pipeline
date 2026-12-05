@@ -3212,7 +3212,8 @@
  "T430": {
   "name": "Meet: The AI Treasury Agent Automating Naira Payroll with Celo & Textile FX",
   "codes": [
-   "celo_8d6bd2780c7d"
+   "celo_8d6bd2780c7d",
+   "celo_a31db52de193"
   ],
   "wallets": []
  },
@@ -4158,6 +4159,118 @@
   "name": "celo_28beb86ba178",
   "codes": [
    "celo_28beb86ba178"
+  ],
+  "wallets": []
+ },
+ "T570": {
+  "name": "Counselor's Table",
+  "codes": [
+   "celo_a7a9f0d41fd3"
+  ],
+  "wallets": []
+ },
+ "T571": {
+  "name": "Monera",
+  "codes": [
+   "celo_e97672462153"
+  ],
+  "wallets": []
+ },
+ "T572": {
+  "name": "Celo Agent Checkout",
+  "codes": [
+   "celo_9b3106eb3013"
+  ],
+  "wallets": []
+ },
+ "T573": {
+  "name": "Stablecoin Corridor Agent",
+  "codes": [
+   "celo_ece06f6283ef"
+  ],
+  "wallets": []
+ },
+ "T574": {
+  "name": "BountyScout",
+  "codes": [
+   "celo_ff55de7ba8c5"
+  ],
+  "wallets": []
+ },
+ "T575": {
+  "name": "Titip",
+  "codes": [
+   "celo_949fcdf914c2"
+  ],
+  "wallets": []
+ },
+ "T576": {
+  "name": "Darban",
+  "codes": [
+   "celo_8601b1d6feb2"
+  ],
+  "wallets": []
+ },
+ "T577": {
+  "name": "BorderlessPay Guard",
+  "codes": [
+   "celo_6c45c5df7df6"
+  ],
+  "wallets": []
+ },
+ "T578": {
+  "name": "Payguard",
+  "codes": [
+   "celo_139a60ae863a"
+  ],
+  "wallets": []
+ },
+ "T579": {
+  "name": "ProxyPin",
+  "codes": [
+   "celo_bfbdb432be74"
+  ],
+  "wallets": []
+ },
+ "T580": {
+  "name": "VaultRunner",
+  "codes": [
+   "celo_47a5a4cd4586"
+  ],
+  "wallets": []
+ },
+ "T581": {
+  "name": "CeloAgentDesk",
+  "codes": [
+   "celo_139d6e167315"
+  ],
+  "wallets": []
+ },
+ "T582": {
+  "name": "celo_22e00bf7221f",
+  "codes": [
+   "celo_22e00bf7221f"
+  ],
+  "wallets": []
+ },
+ "T583": {
+  "name": "celo_ea3016c702c6",
+  "codes": [
+   "celo_ea3016c702c6"
+  ],
+  "wallets": []
+ },
+ "T584": {
+  "name": "celo_9e5ba543f6d4",
+  "codes": [
+   "celo_9e5ba543f6d4"
+  ],
+  "wallets": []
+ },
+ "T585": {
+  "name": "celo_37c22208e0e4",
+  "codes": [
+   "celo_37c22208e0e4"
   ],
   "wallets": []
  }

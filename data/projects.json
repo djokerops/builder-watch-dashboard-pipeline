@@ -18807,7 +18807,7 @@
  {
   "team_id": "T398",
   "hackathon_id": "aob",
-  "project_name": "celo_55a64f75ba4a",
+  "project_name": "Vire",
   "team_name": "Skew",
   "use_case": "",
   "github": "",
@@ -20345,6 +20345,516 @@
   "src_tx": null,
   "meta": {
    "team": "celo_28beb86ba178",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T570",
+  "hackathon_id": "aob",
+  "project_name": "Counselor's Table",
+  "team_name": "Counselor's Table",
+  "use_case": "",
+  "github": "https://github.com/rectinajh/dapan-junshi-celo",
+  "code": "celo_a7a9f0d41fd3",
+  "wallets": [],
+  "builder_ids": [
+   "96b31e6a-7017-4840-9758-4b874dab4c04"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "Counselor's Table",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/rectinajh/dapan-junshi-celo",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T571",
+  "hackathon_id": "aob",
+  "project_name": "Monera",
+  "team_name": "Monera",
+  "use_case": "",
+  "github": "https://github.com/lawrxxx/monera",
+  "code": "celo_e97672462153",
+  "wallets": [],
+  "builder_ids": [
+   "ae1887e7-f019-4783-a0e7-307b0d6aaf03"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "Monera",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/lawrxxx/monera",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T572",
+  "hackathon_id": "aob",
+  "project_name": "Celo Agent Checkout",
+  "team_name": "Celo Agent Checkout",
+  "use_case": "",
+  "github": "https://github.com/evgentampz/celo-agent-checkout",
+  "code": "celo_9b3106eb3013",
+  "wallets": [],
+  "builder_ids": [
+   "bf939e0d-2891-4ae8-ae15-7989744d1c60"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "Celo Agent Checkout",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/evgentampz/celo-agent-checkout",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T573",
+  "hackathon_id": "aob",
+  "project_name": "Stablecoin Corridor Agent",
+  "team_name": "Stablecoin Corridor Agent",
+  "use_case": "",
+  "github": "https://github.com/aoligesszz/celo-agent-stablecoin-corridor",
+  "code": "celo_ece06f6283ef",
+  "wallets": [],
+  "builder_ids": [
+   "6b1b83b3-b656-4141-b29f-855063e90f20"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "Stablecoin Corridor Agent",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/aoligesszz/celo-agent-stablecoin-corridor",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T574",
+  "hackathon_id": "aob",
+  "project_name": "BountyScout",
+  "team_name": "BountyScout",
+  "use_case": "",
+  "github": "https://github.com/Kace2122/celo-agent-vault-checkout",
+  "code": "celo_ff55de7ba8c5",
+  "wallets": [],
+  "builder_ids": [
+   "46bf6260-3884-4639-b694-3b8514bb2021"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "BountyScout",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/Kace2122/celo-agent-vault-checkout",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T575",
+  "hackathon_id": "aob",
+  "project_name": "Titip",
+  "team_name": "Titip",
+  "use_case": "",
+  "github": "https://github.com/Nadanese93/titip",
+  "code": "celo_949fcdf914c2",
+  "wallets": [],
+  "builder_ids": [
+   "2084e900-324c-48ad-bdc9-cc76dda14344"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "Titip",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/Nadanese93/titip",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T576",
+  "hackathon_id": "aob",
+  "project_name": "Darban",
+  "team_name": "Darban",
+  "use_case": "",
+  "github": "https://github.com/ritesh59697/darban",
+  "code": "celo_8601b1d6feb2",
+  "wallets": [],
+  "builder_ids": [
+   "88273a0a-04fe-4ad6-80a3-8df636399048"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "Darban",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/ritesh59697/darban",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T577",
+  "hackathon_id": "aob",
+  "project_name": "BorderlessPay Guard",
+  "team_name": "BorderlessPay Guard",
+  "use_case": "",
+  "github": "https://github.com/GPOLNFT/borderless-pay-guard",
+  "code": "celo_6c45c5df7df6",
+  "wallets": [],
+  "builder_ids": [
+   "a7e5606b-3081-4410-8a88-fad6225be559"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "BorderlessPay Guard",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/GPOLNFT/borderless-pay-guard",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T578",
+  "hackathon_id": "aob",
+  "project_name": "Payguard",
+  "team_name": "Payguard",
+  "use_case": "",
+  "github": "https://github.com/ChangYingdi/payguard-celo",
+  "code": "celo_139a60ae863a",
+  "wallets": [],
+  "builder_ids": [
+   "f0ec56ad-4331-4b28-aefb-4940d9ade6f1"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "Payguard",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/ChangYingdi/payguard-celo",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T579",
+  "hackathon_id": "aob",
+  "project_name": "ProxyPin",
+  "team_name": "ProxyPin",
+  "use_case": "",
+  "github": "https://github.com/Mzee04/proxypin",
+  "code": "celo_bfbdb432be74",
+  "wallets": [],
+  "builder_ids": [
+   "9bb05fb1-3a47-4dc1-8003-6518616968a8"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "ProxyPin",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/Mzee04/proxypin",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T580",
+  "hackathon_id": "aob",
+  "project_name": "VaultRunner",
+  "team_name": "VaultRunner",
+  "use_case": "",
+  "github": "https://github.com/SkEmon44/agent-vault-celo",
+  "code": "celo_47a5a4cd4586",
+  "wallets": [],
+  "builder_ids": [
+   "b2b2772f-51ca-40eb-bc5a-3a446960f708"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "VaultRunner",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/SkEmon44/agent-vault-celo",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T581",
+  "hackathon_id": "aob",
+  "project_name": "CeloAgentDesk",
+  "team_name": "CeloAgentDesk",
+  "use_case": "",
+  "github": "https://github.com/ngominhtam1998/celo-agent-desk",
+  "code": "celo_139d6e167315",
+  "wallets": [],
+  "builder_ids": [
+   "f2af3b7c-6389-4f35-9180-623c875cc529"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "CeloAgentDesk",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "https://github.com/ngominhtam1998/celo-agent-desk",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T582",
+  "hackathon_id": "aob",
+  "project_name": "celo_22e00bf7221f",
+  "team_name": "celo_22e00bf7221f",
+  "use_case": "",
+  "github": "",
+  "code": "celo_22e00bf7221f",
+  "wallets": [],
+  "builder_ids": [
+   "75f5af7b-a40a-4f93-9d57-b94fe9254ec3"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "celo_22e00bf7221f",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T430",
+  "hackathon_id": "aob",
+  "project_name": "celo_a31db52de193",
+  "team_name": "Meet: The AI Treasury Agent Automating Naira Payroll with Celo & Textile FX",
+  "use_case": "",
+  "github": "",
+  "code": "celo_a31db52de193",
+  "wallets": [],
+  "builder_ids": [
+   "8dccfe52-eca4-4b53-a2ed-b438eba1c106"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "Meet: The AI Treasury Agent Automating Naira Payroll with Celo & Textile FX",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T583",
+  "hackathon_id": "aob",
+  "project_name": "celo_ea3016c702c6",
+  "team_name": "celo_ea3016c702c6",
+  "use_case": "",
+  "github": "",
+  "code": "celo_ea3016c702c6",
+  "wallets": [],
+  "builder_ids": [
+   "4ecef447-d6d0-46a5-a248-6efca4b0bf3a"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "celo_ea3016c702c6",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T584",
+  "hackathon_id": "aob",
+  "project_name": "celo_9e5ba543f6d4",
+  "team_name": "celo_9e5ba543f6d4",
+  "use_case": "",
+  "github": "",
+  "code": "celo_9e5ba543f6d4",
+  "wallets": [],
+  "builder_ids": [
+   "73c4aed1-8e5e-4f78-b6cd-1d32c9fb5c9a"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "celo_9e5ba543f6d4",
+   "total_hackathons": "",
+   "use_case": "",
+   "tracks": "",
+   "status": "",
+   "score": "",
+   "tx_count": "",
+   "dev_commits_mar": "",
+   "dev_prs_mar": "",
+   "milestones_done": "",
+   "milestones_total": "",
+   "url": "",
+   "description": "",
+   "uc_source": ""
+  }
+ },
+ {
+  "team_id": "T585",
+  "hackathon_id": "aob",
+  "project_name": "celo_37c22208e0e4",
+  "team_name": "celo_37c22208e0e4",
+  "use_case": "",
+  "github": "",
+  "code": "celo_37c22208e0e4",
+  "wallets": [],
+  "builder_ids": [
+   "da5ee190-7af6-4809-b4b6-8e40b3a19c00"
+  ],
+  "src_tx": null,
+  "meta": {
+   "team": "celo_37c22208e0e4",
    "total_hackathons": "",
    "use_case": "",
    "tracks": "",
