@@ -43,7 +43,8 @@
   "name": "AbaPay",
   "codes": [
    "celo_9d71588659ec",
-   "celo_2719403c6aff"
+   "celo_2719403c6aff",
+   "celo_7ed8773e529c"
   ],
   "wallets": [
    "42fa463798ed129a9b5ee51721cb6db1bfcbe3b9",
@@ -2892,7 +2893,8 @@
  "T385": {
   "name": "Naira-Maker",
   "codes": [
-   "celo_c64fd6aded6a"
+   "celo_c64fd6aded6a",
+   "celo_f773b40b8326"
   ],
   "wallets": []
  },
@@ -3227,7 +3229,8 @@
  "T432": {
   "name": "MOI",
   "codes": [
-   "celo_c9cb9a59fc4c"
+   "celo_c9cb9a59fc4c",
+   "celo_c871b50d856a"
   ],
   "wallets": []
  },
@@ -3674,7 +3677,7 @@
   "wallets": []
  },
  "T496": {
-  "name": "celo_82f3c439feec",
+  "name": "Celo Agent Open",
   "codes": [
    "celo_82f3c439feec"
   ],
@@ -3758,7 +3761,7 @@
   "wallets": []
  },
  "T508": {
-  "name": "celo_10e86a43fdc3",
+  "name": "Ile",
   "codes": [
    "celo_10e86a43fdc3"
   ],
@@ -3779,7 +3782,7 @@
   "wallets": []
  },
  "T511": {
-  "name": "celo_c24c5a65e5a3",
+  "name": "Autumn",
   "codes": [
    "celo_c24c5a65e5a3"
   ],
@@ -3821,7 +3824,7 @@
   "wallets": []
  },
  "T517": {
-  "name": "celo_9f7deabd99a6",
+  "name": "NairaTag",
   "codes": [
    "celo_9f7deabd99a6"
   ],
@@ -4142,7 +4145,7 @@
   "wallets": []
  },
  "T567": {
-  "name": "celo_1cf70e86ddb2",
+  "name": "Pay Ladder",
   "codes": [
    "celo_1cf70e86ddb2"
   ],
@@ -4247,7 +4250,7 @@
   "wallets": []
  },
  "T582": {
-  "name": "celo_22e00bf7221f",
+  "name": "capgate",
   "codes": [
    "celo_22e00bf7221f"
   ],
@@ -4261,7 +4264,7 @@
   "wallets": []
  },
  "T584": {
-  "name": "celo_9e5ba543f6d4",
+  "name": "BorderFlow AI",
   "codes": [
    "celo_9e5ba543f6d4"
   ],
@@ -4271,6 +4274,90 @@
   "name": "celo_37c22208e0e4",
   "codes": [
    "celo_37c22208e0e4"
+  ],
+  "wallets": []
+ },
+ "T586": {
+  "name": "NairaDrop",
+  "codes": [
+   "celo_3f280d78c303"
+  ],
+  "wallets": []
+ },
+ "T587": {
+  "name": "SmartSentinels",
+  "codes": [
+   "celo_7cc25e4858dc"
+  ],
+  "wallets": []
+ },
+ "T588": {
+  "name": "Selaras",
+  "codes": [
+   "celo_05213b7acbd4"
+  ],
+  "wallets": []
+ },
+ "T589": {
+  "name": "DalloPay Corridor Agent",
+  "codes": [
+   "celo_544ef6831a4a"
+  ],
+  "wallets": []
+ },
+ "T590": {
+  "name": "Tendly",
+  "codes": [
+   "celo_ecae7e7d6d24"
+  ],
+  "wallets": []
+ },
+ "T591": {
+  "name": "Arcanum Celo x402 Radar Agent",
+  "codes": [
+   "celo_f15a73f8eb27"
+  ],
+  "wallets": []
+ },
+ "T592": {
+  "name": "BountyGate",
+  "codes": [
+   "celo_f93cd88ba503"
+  ],
+  "wallets": []
+ },
+ "T593": {
+  "name": "MakBots",
+  "codes": [
+   "celo_68d103420bba"
+  ],
+  "wallets": []
+ },
+ "T594": {
+  "name": "celo_434d1c26804d",
+  "codes": [
+   "celo_434d1c26804d"
+  ],
+  "wallets": []
+ },
+ "T595": {
+  "name": "celo_b3ef94dd010c",
+  "codes": [
+   "celo_b3ef94dd010c"
+  ],
+  "wallets": []
+ },
+ "T596": {
+  "name": "celo_056e29532343",
+  "codes": [
+   "celo_056e29532343"
+  ],
+  "wallets": []
+ },
+ "T597": {
+  "name": "celo_b66e0ed2d6d3",
+  "codes": [
+   "celo_b66e0ed2d6d3"
   ],
   "wallets": []
  }
